@@ -4444,17 +4444,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "HK-510ML",
-    "desc": "STEEL BOTTLE COFFEE CUP / SIPPER 510 ML COL BOX 50 PCS CTN",
-    "price": "175.0",
-    "unit": "FOR 1PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "ND-800",
     "desc": "STEEL SLIM BOTTLE 800 ML COLOR BOX MIX COLOR 50",
     "price": "180.0",
@@ -4464,17 +4453,6 @@ const PRODUCTS = [
     "moq": 6,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "8725",
-    "desc": "STEEL BOTTLE 500 ML PUSH BUTTON COL BOX MIX CHARACTER 50 PCS CTN",
-    "price": "190.0",
-    "unit": "FOR 1PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "HK-001",
@@ -4532,28 +4510,6 @@ const PRODUCTS = [
     "new_arrival": "YES"
   },
   {
-    "code": "SD-800",
-    "desc": "STEEL BOTTLE  800 ML COL BOX MIX COLOR 50 PCS CTN",
-    "price": "215.0",
-    "unit": "FOR 1PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "SP-500",
-    "desc": "SOWA PARIS COLA BOTTLE HOT & COLD 500 ML COLOR BOX 60 PCS CTN",
-    "price": "225.0",
-    "unit": "FOR 1 PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "HK-900",
     "desc": "STEEL HANDLE  SIPPER 900 ML COLOR BOX 50 PCS CTN",
     "price": "230.0",
@@ -4568,28 +4524,6 @@ const PRODUCTS = [
     "code": "7744",
     "desc": "STEEL BOTTLE 500 ML COL BOX MIX COLOR 50 PCS CTN",
     "price": "250.0",
-    "unit": "FOR 1PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "82018",
-    "desc": "STEEL BOTTLE 500 ML COL BOX MIX PRINT 50 PCS CTN",
-    "price": "240.0",
-    "unit": "FOR 1 PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SD-1000",
-    "desc": "STEEL BOTTLE  1000 ML COL BOX MIX COLOR 50 PCS CTN",
-    "price": "245.0",
     "unit": "FOR 1PCS",
     "category": "BOTTLES",
     "department": "vaccum_bottles",
@@ -4664,17 +4598,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "8193",
-    "desc": "STEEL BOTTLE 600 ML COL BOX SIPPER CAP MIX PRINT 50 PCS CTN",
-    "price": "290.0",
-    "unit": "FOR 1 PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
     "code": "SP-750",
     "desc": "STEEL COLA BOTTLE SOWA PARIS 750 ML COLOR BOX 40 PCS CTN",
     "price": "295.0",
@@ -4711,28 +4634,6 @@ const PRODUCTS = [
     "code": "8173",
     "desc": "STEEL BOTTLE 600 ML COL BOX PUSH BUTTON MIX PRINT 50 PCS CTN",
     "price": "310.0",
-    "unit": "FOR 1 PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "8202",
-    "desc": "STEEL BOTTLE 600 ML COL BOX PUSH BUTTON MIX PRINT 50 PCS CTN",
-    "price": "320.0",
-    "unit": "FOR 1 PCS",
-    "category": "BOTTLES",
-    "department": "vaccum_bottles",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SP-1000",
-    "desc": "SOWA PARIS COLA BOTTLE 1000 ML COLOR BOX 40 PCS CTN",
-    "price": "340.0",
     "unit": "FOR 1 PCS",
     "category": "BOTTLES",
     "department": "vaccum_bottles",
