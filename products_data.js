@@ -6972,6 +6972,50 @@ const PRODUCTS = [
     "moq": 2,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "Q16181-1",
+    "desc": "EMPIRE HIGH BOROSILICATE KETTLE 1280 ML WITH STRAINER 24 PCS CTN",
+    "price": "500",
+    "unit": "FOR 1 PCS",
+    "category": "GLASS JUG",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q16188-1",
+    "desc": "EMPIRE HIGH BOROSILICATE KETTLE 1280 ML WITH STRAINER 24 PCS CTN",
+    "price": "700",
+    "unit": "FOR 1 PCS",
+    "category": "GLASS JUG",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q16183-1",
+    "desc": "EMPIRE HIGH BOROSILICATE KETTLE 1280 ML WITH STRAINER 24 PCS CTN",
+    "price": "650",
+    "unit": "FOR 1 PCS",
+    "category": "GLASS JUG",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q16188-1H",
+    "desc": "EMPIRE HIGH BOROSILICATE KETTLE 1280 ML WITH STRAINER 24 PCS CTN",
+    "price": "750",
+    "unit": "FOR 1 PCS",
+    "category": "GLASS JUG",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
