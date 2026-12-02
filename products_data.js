@@ -6653,6 +6653,105 @@ const PRODUCTS = [
     "moq": 6,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "HK-562",
+    "desc": "STEEL BOTTLE 700 ML 50 PCS CTN",
+    "price": "260",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK564-600",
+    "desc": "STEEL TUMBLER 600 ML 50 PCS CTN",
+    "price": "290",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK564-900",
+    "desc": "STEEL TUMBLER 900 ML 50 PCS CTN",
+    "price": "300",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-565",
+    "desc": "STEEL BOTTLE 800 ML 50 PCS CTN",
+    "price": "250",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-566",
+    "desc": "STEEL TUMBLER SIPPER 800 ML 50 PCS CTN",
+    "price": "300",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-567",
+    "desc": "STEEL TUMBLER 800 ML 40 PCS CTN",
+    "price": "435",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-568",
+    "desc": "STEEL BOTTLE 300 ML 50 PCS CTN",
+    "price": "200",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-569",
+    "desc": "STEEL TUMBLER 1200 ML 25 PCS CTN",
+    "price": "480",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-571",
+    "desc": "STEEL TUMBLER 1250 ML 25 PCS CTN",
+    "price": "580",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
