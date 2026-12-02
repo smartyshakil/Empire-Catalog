@@ -6686,6 +6686,50 @@ const PRODUCTS = [
     "moq": 4,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "WAGC-4",
+    "desc": "GLACIRA WATER GLASS 360 ML 6 PC COLOR BOX 8 SET CTN",
+    "price": "280",
+    "unit": "FOR 6 PCS",
+    "category": "WATER GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "WAGC-5",
+    "desc": "GLACIRA WATER GLASS 360 ML 6 PC COLOR BOX 8 SET CTN",
+    "price": "280",
+    "unit": "FOR 6 PCS",
+    "category": "WATER GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "WAGC-6",
+    "desc": "GLACIRA WATER GLASS 360 ML 6 PC COLOR BOX 8 SET CTN",
+    "price": "280",
+    "unit": "FOR 6 PCS",
+    "category": "WATER GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "WAGC-7",
+    "desc": "GLACIRA WATER GLASS 360 ML 6 PC COLOR BOX 8 SET CTN",
+    "price": "280",
+    "unit": "FOR 6 PCS",
+    "category": "WATER GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
