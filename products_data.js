@@ -6730,6 +6730,50 @@ const PRODUCTS = [
     "moq": 4,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "WIGC-4",
+    "desc": "GLACIRA WHISKEY GLASS 315 ML 6 PC COL BOX 8 SET CTN",
+    "price": "260",
+    "unit": "FOR 6 PCS",
+    "category": "WHISKEY GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "WIGC-5",
+    "desc": "GLACIRA WHISKEY GLASS 315 ML 6 PC COL BOX 8 SET CTN",
+    "price": "260",
+    "unit": "FOR 6 PCS",
+    "category": "WHISKEY GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "WIGC-6",
+    "desc": "GLACIRA WHISKEY GLASS 315 ML 6 PC COL BOX 8 SET CTN",
+    "price": "260",
+    "unit": "FOR 6 PCS",
+    "category": "WHISKEY GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "WIGC-7",
+    "desc": "GLACIRA WHISKEY GLASS 315 ML 6 PC COL BOX 8 SET CTN",
+    "price": "260",
+    "unit": "FOR 6 PCS",
+    "category": "WHISKEY GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
