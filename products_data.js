@@ -2314,7 +2314,7 @@ const PRODUCTS = [
     "desc": "SHINEMAX BOROSILICATE GLASS BOTTLE 500 ML 1 PC COLOR BOX 60 PCS CTN",
     "price": "110.0",
     "unit": "FOR 1 PCS",
-    "category": "GLASS BOTTLE",
+    "category": "GLASS BOTTLES",
     "department": "Glassware",
     "moq": 12,
     "status": "In Stock",
