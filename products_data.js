@@ -6620,6 +6620,39 @@ const PRODUCTS = [
     "moq": 12,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "MOOD CUP",
+    "desc": "MOOD CUP STEEL TUMBLER 900 ML 50 PCS CTN",
+    "price": "310",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "Glassware",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-559",
+    "desc": "STEEL TUMBLER 600 ML 50 PCS CTN",
+    "price": "390",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "Glassware",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-560",
+    "desc": "STEEL BOTTLE 700 ML 50 PCS CTN",
+    "price": "260",
+    "unit": "FOR 1 PCS",
+    "category": "VACCUM BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
