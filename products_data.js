@@ -6675,6 +6675,17 @@ const PRODUCTS = [
     "moq": 60,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "GCBR03",
+    "desc": "GLACIRA BOROSILICATE WATER GLASS 320 ML ROUND 6 PC COL BOX 12 SET CTN",
+    "price": "195",
+    "unit": "FOR 6 PCS",
+    "category": "BORO WATER GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
