@@ -6785,6 +6785,105 @@ const PRODUCTS = [
     "moq": 10,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "Q1031-7",
+    "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 10 SET CTN",
+    "price": "850",
+    "unit": "FOR 7 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q1031-7H",
+    "desc": "EMPIRE 7 PCS KETTLE SET AMBER COLOR WITH GIFT BOX PACKING 10 SET CTN",
+    "price": "1000",
+    "unit": "FOR 7 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q1033-7H",
+    "desc": "EMPIRE 7 PCS KETTLE SET AMBER COLOR WITH GIFT BOX PACKING 12 SET CTN",
+    "price": "1000",
+    "unit": "FOR 7 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q1034-5",
+    "desc": "EMPIRE 5 PCS KETTLE SET WITH GIFT BOX PACKING 16 SET CTN",
+    "price": "800",
+    "unit": "FOR 5 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q1035-5",
+    "desc": "EMPIRE 5 PCS KETTLE SET WITH GIFT BOX PACKING 16 SET CTN",
+    "price": "875",
+    "unit": "FOR 5 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q1036-7",
+    "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 12 SET CTN",
+    "price": "900",
+    "unit": "FOR 7 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q1037-5",
+    "desc": "EMPIRE 5 PCS KETTLE SET WITH GIFT BOX PACKING 16 SET CTN",
+    "price": "900",
+    "unit": "FOR 5 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q1037-7",
+    "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 12 SET CTN",
+    "price": "1100",
+    "unit": "FOR 7 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q1037-7H",
+    "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 12 SET CTN",
+    "price": "1100",
+    "unit": "FOR 7 PCS",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
