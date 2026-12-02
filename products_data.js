@@ -4567,7 +4567,7 @@ const PRODUCTS = [
   {
     "code": "7744",
     "desc": "STEEL BOTTLE 500 ML COL BOX MIX COLOR 50 PCS CTN",
-    "price": "240",
+    "price": "250",
     "unit": "FOR 1PCS",
     "category": "BOTTLES",
     "department": "vaccum_bottles",
@@ -6606,6 +6606,17 @@ const PRODUCTS = [
     "unit": "FOR 6 PCS",
     "category": "TEA MUG",
     "department": "Glassware",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "8182",
+    "desc": "STEEL POCKET BOTTLE 250 ML COL BOX 120 PCS CTN",
+    "price": "155",
+    "unit": "FOR 1PCS",
+    "category": "VACCUM BOTTLE",
+    "department": "vaccum_bottles",
     "moq": 12,
     "status": "In Stock",
     "new_arrival": ""
