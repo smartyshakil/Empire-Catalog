@@ -6884,6 +6884,94 @@ const PRODUCTS = [
     "moq": 2,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "Q8632-1H",
+    "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 2500 ML WITH HANDLE 16 PCS CTN",
+    "price": "775",
+    "unit": "FOR 1 PCS",
+    "category": "BORO SERVING BOWL",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q8711-1",
+    "desc": "EMPIRE HIGH BOROSILICATE GLASS POT 1800 ML WITH COLOR BOX 24 PCS CTN",
+    "price": "375",
+    "unit": "FOR 1 PCS",
+    "category": "BORO SERVING BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q8712-1",
+    "desc": "EMPIRE HIGH BOROSILICATE AMBER GLASS POT1800 ML COLOR BOX 24 PCS CTN",
+    "price": "425",
+    "unit": "FOR 1 PCS",
+    "category": "BORO SERVING BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q8718-1H",
+    "desc": "EMPIRE HIGH BOROSILICATE AMBER GLASS POT 1800 ML COLOR BOX  24 PCS CTN",
+    "price": "425",
+    "unit": "FOR 1 PCS",
+    "category": "BORO SERVING BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q8722-1H",
+    "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 1800 ML WITH HANDLE 18 PCS CTN",
+    "price": "675",
+    "unit": "FOR 1 PCS",
+    "category": "BORO SERVING BOWL",
+    "department": "Glassware",
+    "moq": 3,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q8723-1",
+    "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 2500 ML WITH HANDLE 18 PCS CTN",
+    "price": "675",
+    "unit": "FOR 1 PCS",
+    "category": "BORO SERVING BOWL",
+    "department": "Glassware",
+    "moq": 3,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q8727-1H",
+    "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 1800 ML WITH HANDLE 18 PCS CTN",
+    "price": "675",
+    "unit": "FOR 1 PCS",
+    "category": "BORO SERVING BOWL",
+    "department": "Glassware",
+    "moq": 3,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "Q8837-1H",
+    "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 3200 ML WITH HANDLE 12 PCS CTN",
+    "price": "875",
+    "unit": "FOR 1 PCS",
+    "category": "BORO SERVING BOWL",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
