@@ -6774,6 +6774,17 @@ const PRODUCTS = [
     "moq": 4,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "GC0500",
+    "desc": "GLACIRA CORK BOTTLE 1000 ML COLOR BOX PACKING 30 PCS CTN",
+    "price": "100",
+    "unit": "FOR 1 PCS",
+    "category": "GLASS BOTTLES",
+    "department": "Glassware",
+    "moq": 10,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
