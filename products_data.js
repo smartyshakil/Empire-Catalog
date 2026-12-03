@@ -6521,6 +6521,72 @@ const PRODUCTS = [
     "moq": 4,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "3338-3",
+    "desc": "EMPIRE SPOON SET 6 PCS SET  BRISTLE PACKING 240 SET CTN",
+    "price": "40",
+    "unit": "FOR 6 PCS",
+    "category": "CUTLERY SET",
+    "department": "Kitchenware",
+    "moq": 24,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "3338-4",
+    "desc": "EMPIRE FORK SET 6 PCS SET  BRISTLE PACKING 240 SET CTN",
+    "price": "40",
+    "unit": "FOR 6 PCS",
+    "category": "CUTLERY SET",
+    "department": "Kitchenware",
+    "moq": 24,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "3338-5",
+    "desc": "EMPIRE SPOON SET 6 PCS SET  BRISTLE PACKING 240 SET CTN",
+    "price": "42",
+    "unit": "FOR 6 PCS",
+    "category": "CUTLERY SET",
+    "department": "Kitchenware",
+    "moq": 24,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "3338-6",
+    "desc": "EMPIRE SPOON SET 6 PCS SET  BRISTLE PACKING 240 SET CTN",
+    "price": "42",
+    "unit": "FOR 6 PCS",
+    "category": "CUTLERY SET",
+    "department": "Kitchenware",
+    "moq": 24,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "MEGA-500",
+    "desc": "MEGA BULLET FLIP CAP 500 ML WITH COLOR BOX 36 PCS CTN",
+    "price": "210",
+    "unit": "FOR 1 PCS",
+    "category": "BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "ARROWS 1000",
+    "desc": "ARROWS COLA BOTTLE 1000 ML COLOR BOX 24 PCS CTN",
+    "price": "290",
+    "unit": "FOR 1 PCS",
+    "category": "BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
