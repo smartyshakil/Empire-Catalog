@@ -1353,28 +1353,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "KRZB406",
-    "desc": "KARBON TEA MUG 65 ML COL BOX 24 SET CTN",
-    "price": "130.0",
-    "unit": "FOR 6PCS",
-    "category": "TEA MUG",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "SMTC217-1",
-    "desc": "SHINE MAX SMALL TEA CUP 95 ML 6 PC COL BOX 24 SET CTN",
-    "price": "135.0",
-    "unit": "FOR 6PCS",
-    "category": "TEA MUG",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "KRZB162",
     "desc": "KARBON TEA MUG 110 ML COL BOX 16 SET CTN",
     "price": "140.0",
@@ -1725,28 +1703,6 @@ const PRODUCTS = [
     "moq": 12,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "LXCY006",
-    "desc": "LANGXU SUGAR POT WITH LID 385 ML COL BOX 24 SET CTN",
-    "price": "110.0",
-    "unit": "FOR 1PCS",
-    "category": "LID MUG",
-    "department": "Glassware",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "LXCY007",
-    "desc": "LANGXU SUGAR POT WITH LID 385 ML COL BOX 24 SET CTN",
-    "price": "110.0",
-    "unit": "FOR 1PCS",
-    "category": "LID MUG",
-    "department": "Glassware",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "SMWH96-L8",
@@ -2519,31 +2475,9 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "SP-220A-L3",
-    "desc": "SOWA PARIS BOROSILICATE JAR WDN LID 220 ML SQUARE 3 PC COL BOX 16 SET CTN",
-    "price": "145.0",
-    "unit": "FOR 3PCS",
-    "category": "WOODEN 3 PCS",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "SP-320-L3",
     "desc": "SOWA PARIS BOROSILICATE JAR WDN LID 320 ML ROUND 3 PC COL BOX 16 SET CTN",
     "price": "160.0",
-    "unit": "FOR 3PCS",
-    "category": "WOODEN 3 PCS",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "SP-270A-L3",
-    "desc": "SOWA PARIS BOROSILICATE JAR WDN LID 270 ML SQUARE 3 PC COL BOX 16 SET CTN",
-    "price": "165.0",
     "unit": "FOR 3PCS",
     "category": "WOODEN 3 PCS",
     "department": "Glassware",
@@ -2618,17 +2552,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "TAG-350-2",
-    "desc": "STEEL CANISTER INNER GLASS 325 ML 2 PC COLOR BOX 24 SET CTN",
-    "price": "145.0",
-    "unit": "FOR 2PCS",
-    "category": "CANISTER",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "SMBT-921-L3",
     "desc": "SHINE MAX BAKEWARE SET 0.9L+1.1L+1.8L COL BOX - 8 SET CTN",
     "price": "500.0",
@@ -2693,17 +2616,6 @@ const PRODUCTS = [
     "moq": 2,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "SMBB02-3600G",
-    "desc": "SHINE MAX DISPENSER PLAIN 3600 ML WITH STAND 12 SET CTN",
-    "price": "700.0",
-    "unit": "FOR 1 PCS",
-    "category": "DISPENSER",
-    "department": "Glassware",
-    "moq": 2,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "SMBB11-3200-B",
@@ -2794,17 +2706,6 @@ const PRODUCTS = [
     "new_arrival": "YES"
   },
   {
-    "code": "LXGP001",
-    "desc": "LANGXU BUBBLE PLATE - 16 PC CTN",
-    "price": "135.0",
-    "unit": "FOR 1PCS",
-    "category": "FRUIT PLATE",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "LXGP002",
     "desc": "LANGXU BUBBLE PLATE 11 INCHES- 12 PCS CTN",
     "price": "220.0",
@@ -2886,17 +2787,6 @@ const PRODUCTS = [
     "desc": "LANGXU ROUND BOWL 1250 ML 2 PCS SET COLOR BOX 12 SET CTN",
     "price": "260.0",
     "unit": "FOR 2PCS",
-    "category": "GLASS PLAIN BOWL",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "LXW113",
-    "desc": "LANGXU ROUND BOWL 700 ML 4 PCS SET COLOR BOX 12 SET CTN",
-    "price": "300.0",
-    "unit": "FOR 4PCS",
     "category": "GLASS PLAIN BOWL",
     "department": "Glassware",
     "moq": 4,
@@ -3155,17 +3045,6 @@ const PRODUCTS = [
     "moq": 6,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "RE-1000",
-    "desc": "TAG RECTANGLE BOWL WITH LID 1000 ML COLOR BOX 24 PCS CTN",
-    "price": "150.0",
-    "unit": "FOR 1PCS",
-    "category": "GLASS LUNCH BOX",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "RE-1500",
@@ -3938,17 +3817,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "1321-12",
-    "desc": "EMPIRE ACRYLIC SIPPER BOX PACK 60 PCS CTN",
-    "price": "145.0",
-    "unit": "FOR 1 PCS",
-    "category": "ACRYLIC SIPPER",
-    "department": "Kitchenware",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "WDN-3PCS",
     "desc": "WOODEN MDF TRAY 3 PCS BRISTLE PACK 4 COLOR MIX IN CTN 12 SET CTN",
     "price": "300.0",
@@ -3969,17 +3837,6 @@ const PRODUCTS = [
     "moq": 100,
     "status": "In Stock",
     "new_arrival": ""
-  },
-  {
-    "code": "EMP-TP48-12",
-    "desc": "EMPIRE SALT/PEPPER JAR  12 PCS INNER 144 PC CTN",
-    "price": "33.0",
-    "unit": "FOR 1 PCS",
-    "category": "SALT PEPPER",
-    "department": "Kitchenware",
-    "moq": 36,
-    "status": "In Stock",
-    "new_arrival": "YES"
   },
   {
     "code": "JARA 14",
@@ -4015,33 +3872,11 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "EMP-TP48-SET",
-    "desc": "SALT PEPPER STAND COLOR BOX PACKING 72 SET CTN",
-    "price": "112.0",
-    "unit": "FOR 1 SET",
-    "category": "SALT PEPPER",
-    "department": "Kitchenware",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
     "code": "GARLIC BLADE",
     "desc": "GARLIC BLADE COMPATIBLE WITH ANMOL 2L CHOOPER 100 PCS CTN",
     "price": "150.0",
     "unit": "FOR 1 PCS",
     "category": "MISC",
-    "department": "Kitchenware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "BOHEMIC-2PC",
-    "desc": "BOHEMIA BOWL SET 2 PC GIFT BOX 50 SET IN CTN",
-    "price": "200.0",
-    "unit": "FOR 1 SET",
-    "category": "CERAMIC BOWL SET",
     "department": "Kitchenware",
     "moq": 4,
     "status": "In Stock",
@@ -4070,28 +3905,6 @@ const PRODUCTS = [
     "new_arrival": "YES"
   },
   {
-    "code": "BOHEMIA-4PC",
-    "desc": "BOHEMIA 4 PCS BOWL SET GIFT BOX PACK 24 SET IN CTN",
-    "price": "325.0",
-    "unit": "FOR 1 SET",
-    "category": "CERAMIC BOWL SET",
-    "department": "Kitchenware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "ANMOL SS KETTLE",
-    "desc": "ANMOL ELECTRIC KETTLE 1.8 LTR COL BOX 12 PCS CTN",
-    "price": "350.0",
-    "unit": "FOR 1 PCS",
-    "category": "ELECTRIC KETTLE",
-    "department": "Kitchenware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
     "code": "EMP-115",
     "desc": "ANMOL MULTIPURPOSE STAND WITH COL BOX 36 PCS IN CTN",
     "price": "360.0",
@@ -4108,28 +3921,6 @@ const PRODUCTS = [
     "price": "400.0",
     "unit": "FOR 1 SET",
     "category": "CUTLERY SET",
-    "department": "Kitchenware",
-    "moq": 2,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "METAL TRAY",
-    "desc": "ANMOL METAL TRAY 3 PCS SET COLOR BOX 20 SET IN CTN",
-    "price": "400.0",
-    "unit": "FOR 1 SET",
-    "category": "MISC",
-    "department": "Kitchenware",
-    "moq": 2,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "BOHEMIA-6PC",
-    "desc": "BOHEMIA 6 PCS BOWL SET GIFT BOX 20 SET IN CTN",
-    "price": "450.0",
-    "unit": "FOR 1 SET",
-    "category": "CERAMIC BOWL SET",
     "department": "Kitchenware",
     "moq": 2,
     "status": "In Stock",
@@ -4167,72 +3958,6 @@ const PRODUCTS = [
     "moq": 2,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "PNP-001",
-    "desc": "ANMOL PINEAPPLE CUTLERY SET COL BOX 8 SET CTN",
-    "price": "1200.0",
-    "unit": "FOR 1 SET",
-    "category": "MISC",
-    "department": "Kitchenware",
-    "moq": 1,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "AM-786-5",
-    "desc": "ANMOL 38 PCS NEW BONE CHINA DINNE SET POLYFOAM PACKNG 1 SET CTN",
-    "price": "4000.0",
-    "unit": "FOR 1 SET",
-    "category": "DINNER SET",
-    "department": "Kitchenware",
-    "moq": 1,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "AM-786-4",
-    "desc": "ANMOL 38 PCS NEW BONE CHINA DINNE SET POLYFOAM PACKNG 1 SET CTN",
-    "price": "4000.0",
-    "unit": "FOR 1 SET",
-    "category": "DINNER SET",
-    "department": "Kitchenware",
-    "moq": 1,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "AM-786-3",
-    "desc": "ANMOL 38 PCS NEW BONE CHINA DINNE SET POLYFOAM PACKNG 1 SET CTN",
-    "price": "4000.0",
-    "unit": "FOR 1 SET",
-    "category": "DINNER SET",
-    "department": "Kitchenware",
-    "moq": 1,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "AM-786-2",
-    "desc": "ANMOL 38 PCS NEW BONE CHINA DINNE SET POLYFOAM PACKNG 1 SET CTN",
-    "price": "4000.0",
-    "unit": "FOR 1 SET",
-    "category": "DINNER SET",
-    "department": "Kitchenware",
-    "moq": 1,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "AM-786-1",
-    "desc": "ANMOL 38 PCS NEW BONE CHINA DINNE SET POLYFOAM PACKNG 1 SET CTN",
-    "price": "4000.0",
-    "unit": "FOR 1 SET",
-    "category": "DINNER SET",
-    "department": "Kitchenware",
-    "moq": 1,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "PP-900-281",
@@ -4642,17 +4367,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "SMWB1031-1000",
-    "desc": "SHINEMAX BOROSILICATE GLASS WATER BOTTLE 1000 ML COL BOX 24 PCS CTN",
-    "price": "230.0",
-    "unit": "FOR 1 PCS",
-    "category": "GLASS BOTTLES",
-    "department": "Glassware",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
     "code": "SMWB1036-1000",
     "desc": "SHINEMAX GLASS BOTTLE PUSH CAP 1000 ML COLOR BOX 30 PCS CTN",
     "price": "180.0",
@@ -4730,39 +4444,6 @@ const PRODUCTS = [
     "new_arrival": "YES"
   },
   {
-    "code": "SMTC247-2A",
-    "desc": "SHINEMAX SMALL TEA MUG 90ML COLOR BOX-24 SETS IN CTN",
-    "price": "130.0",
-    "unit": "FOR 6PCS",
-    "category": "TEA MUG",
-    "department": "Glassware",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "SMTC247-2B",
-    "desc": "SHINEMAX SMALL TEA MUG 90ML COLOR BOX-24 SETS IN CTN",
-    "price": "130.0",
-    "unit": "FOR 6PCS",
-    "category": "TEA MUG",
-    "department": "Glassware",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "SMTC247-2C",
-    "desc": "SHINEMAX SMALL TEA MUG 90ML COLOR BOX-24 SETS IN CTN",
-    "price": "130.0",
-    "unit": "FOR 6PCS",
-    "category": "TEA MUG",
-    "department": "Glassware",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "SMBB02-3600-BE",
     "desc": "SHINE MAX DISPENSER PRINTED 3600 ML WITH STAND 12 SET CTN",
     "price": "750.0",
@@ -4827,17 +4508,6 @@ const PRODUCTS = [
     "moq": 4,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "SMTC237-2",
-    "desc": "SHINE MAX SMALL TEA MUG 93 ML 6 PC COL BOX 24 SET CTN",
-    "price": "135.0",
-    "unit": "FOR 6PCS",
-    "category": "TEA MUG",
-    "department": "Glassware",
-    "moq": 12,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "SWG0312A-B",
@@ -5027,17 +4697,6 @@ const PRODUCTS = [
     "new_arrival": "YES"
   },
   {
-    "code": "SMTC283A",
-    "desc": "SHINEMAX SMALL TEA MUG 105 ML COLOR BOX 16 SET CTN",
-    "price": "145.0",
-    "unit": "FOR 6 PCS",
-    "category": "TEA MUG",
-    "department": "Glassware",
-    "moq": 8,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
     "code": "SMTC283B",
     "desc": "SHINEMAX SMALL TEA MUG 105 ML COLOR BOX 16 SET CTN",
     "price": "145.0",
@@ -5050,17 +4709,6 @@ const PRODUCTS = [
   },
   {
     "code": "SMTC283C",
-    "desc": "SHINEMAX SMALL TEA MUG 105 ML COLOR BOX 16 SET CTN",
-    "price": "145.0",
-    "unit": "FOR 6 PCS",
-    "category": "TEA MUG",
-    "department": "Glassware",
-    "moq": 8,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMTC286A",
     "desc": "SHINEMAX SMALL TEA MUG 105 ML COLOR BOX 16 SET CTN",
     "price": "145.0",
     "unit": "FOR 6 PCS",
@@ -6103,17 +5751,6 @@ const PRODUCTS = [
     "moq": 6,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "TAG-350-550-750-1",
-    "desc": "STEEL CANISTER INNER GLASS 325 ML+550ML+750ML 3 PCS COLOR BOX 12 SET CTN",
-    "price": "325.0",
-    "unit": "FOR 3PCS",
-    "category": "CANISTER",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "SMWH69-L7",
