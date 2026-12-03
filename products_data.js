@@ -6349,7 +6349,7 @@ const PRODUCTS = [
   {
     "code": "Q1036-7",
     "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 12 SET CTN",
-    "price": "900.0",
+    "price": "950.0",
     "unit": "FOR 7 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6371,7 +6371,7 @@ const PRODUCTS = [
   {
     "code": "Q1037-7",
     "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 12 SET CTN",
-    "price": "1100.0",
+    "price": "1000.0",
     "unit": "FOR 7 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6525,7 +6525,7 @@ const PRODUCTS = [
   {
     "code": "3338-3",
     "desc": "EMPIRE SPOON SET 6 PCS SET  BRISTLE PACKING 240 SET CTN",
-    "price": "40",
+    "price": "40.0",
     "unit": "FOR 6 PCS",
     "category": "CUTLERY SET",
     "department": "Kitchenware",
@@ -6536,7 +6536,7 @@ const PRODUCTS = [
   {
     "code": "3338-4",
     "desc": "EMPIRE FORK SET 6 PCS SET  BRISTLE PACKING 240 SET CTN",
-    "price": "40",
+    "price": "40.0",
     "unit": "FOR 6 PCS",
     "category": "CUTLERY SET",
     "department": "Kitchenware",
@@ -6547,7 +6547,7 @@ const PRODUCTS = [
   {
     "code": "3338-5",
     "desc": "EMPIRE SPOON SET 6 PCS SET  BRISTLE PACKING 240 SET CTN",
-    "price": "42",
+    "price": "42.0",
     "unit": "FOR 6 PCS",
     "category": "CUTLERY SET",
     "department": "Kitchenware",
@@ -6558,7 +6558,7 @@ const PRODUCTS = [
   {
     "code": "3338-6",
     "desc": "EMPIRE SPOON SET 6 PCS SET  BRISTLE PACKING 240 SET CTN",
-    "price": "42",
+    "price": "42.0",
     "unit": "FOR 6 PCS",
     "category": "CUTLERY SET",
     "department": "Kitchenware",
@@ -6569,7 +6569,7 @@ const PRODUCTS = [
   {
     "code": "MEGA-500",
     "desc": "MEGA BULLET FLIP CAP 500 ML WITH COLOR BOX 36 PCS CTN",
-    "price": "210",
+    "price": "210.0",
     "unit": "FOR 1 PCS",
     "category": "BOTTLES",
     "department": "vaccum_bottles",
@@ -6580,7 +6580,7 @@ const PRODUCTS = [
   {
     "code": "ARROWS 1000",
     "desc": "ARROWS COLA BOTTLE 1000 ML COLOR BOX 24 PCS CTN",
-    "price": "290",
+    "price": "290.0",
     "unit": "FOR 1 PCS",
     "category": "BOTTLES",
     "department": "vaccum_bottles",
