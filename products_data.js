@@ -6044,7 +6044,7 @@ const PRODUCTS = [
     "price": "390.0",
     "unit": "FOR 1 PCS",
     "category": "BOTTLES",
-    "department": "Glassware",
+    "department": "vaccum_bottles",
     "moq": 6,
     "status": "In Stock",
     "new_arrival": ""
