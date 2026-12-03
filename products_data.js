@@ -11,17 +11,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "JGGC-07",
-    "desc": "GLACIRA JUICE GLASS 220 ML 6 PC COL BOX 12 SET CTN",
-    "price": "165.0",
-    "unit": "FOR 6 PCS",
-    "category": "JUICE GLASS",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
     "code": "LXY4008",
     "desc": "LANGXU SQUARE PLAZA JUICE GLASS 170 ML COLOR BOX 12 SET CTN",
     "price": "175.0",
@@ -144,39 +133,6 @@ const PRODUCTS = [
   },
   {
     "code": "SWG0615-1",
-    "desc": "SHINE MAX WHISKEY GLASS 340 ML 6 PC COL BOX 8 SET CTN",
-    "price": "320.0",
-    "unit": "FOR 6PCS",
-    "category": "WHISKEY GLASS",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "SWG0615-2",
-    "desc": "SHINE MAX WHISKEY GLASS 340 ML 6 PC COL BOX 8 SET CTN",
-    "price": "320.0",
-    "unit": "FOR 6PCS",
-    "category": "WHISKEY GLASS",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "SWG0615-3",
-    "desc": "SHINE MAX WHISKEY GLASS 340 ML 6 PC COL BOX 8 SET CTN",
-    "price": "320.0",
-    "unit": "FOR 6PCS",
-    "category": "WHISKEY GLASS",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "SWG0615-4",
     "desc": "SHINE MAX WHISKEY GLASS 340 ML 6 PC COL BOX 8 SET CTN",
     "price": "320.0",
     "unit": "FOR 6PCS",
@@ -333,28 +289,6 @@ const PRODUCTS = [
     "code": "SWG2023",
     "desc": "SHINE MAX WATER GLASS 250 ML 6 PC COL BOX 12 SET CTN",
     "price": "260.0",
-    "unit": "FOR 6PCS",
-    "category": "WATER GLASS",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "DSKB032-3",
-    "desc": "DELI SOGA PREMIUM WATER GLASS 320 ML 6 PC COL BOX 8 SET CTN",
-    "price": "260.0",
-    "unit": "FOR 6PCS",
-    "category": "WATER GLASS",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
-    "code": "ES1005",
-    "desc": "DELI PREMIUM 320 ML WATER GLASS 6 PCS COL BOX 8 SET CTN",
-    "price": "270.0",
     "unit": "FOR 6PCS",
     "category": "WATER GLASS",
     "department": "Glassware",
@@ -661,17 +595,6 @@ const PRODUCTS = [
   },
   {
     "code": "SWG0393-GT",
-    "desc": "SHINE MAX COLORED WHISKEY GLASS GIFT BOX 6 SET CTN",
-    "price": "850.0",
-    "unit": "FOR 6 PCS",
-    "category": "COLORED GLASS",
-    "department": "Glassware",
-    "moq": 6,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SWG0393-GL",
     "desc": "SHINE MAX COLORED WHISKEY GLASS GIFT BOX 6 SET CTN",
     "price": "850.0",
     "unit": "FOR 6 PCS",
@@ -1309,17 +1232,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "LXZB08",
-    "desc": "LANGXU BEER MUG 375 ML 2 PC COL BOX 18 SET CTN",
-    "price": "140.0",
-    "unit": "FOR 2PCS",
-    "category": "BEER MUG",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "LXZB20-1",
     "desc": "LANGXU BEER MUG 2 PC 290 ML - 24 SET CTN",
     "price": "140.0",
@@ -1342,17 +1254,6 @@ const PRODUCTS = [
     "new_arrival": "YES"
   },
   {
-    "code": "LXZB18",
-    "desc": "LANGXU BEER MUG 2 PC 405 ML - 18 SET CTN",
-    "price": "150.0",
-    "unit": "FOR 2PCS",
-    "category": "BEER MUG",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "SMJC138-1",
     "desc": "SHINEMAX BEER MUG 2 PC 400 ML-18 SET CTN",
     "price": "150.0",
@@ -1362,17 +1263,6 @@ const PRODUCTS = [
     "moq": 6,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "LXZB17-1",
-    "desc": "LANGXU 2 PC BEER MUG 360 ML-18 SET CTN",
-    "price": "160.0",
-    "unit": "FOR 2PCS",
-    "category": "BEER MUG",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "LXZB05-375",
@@ -1419,17 +1309,6 @@ const PRODUCTS = [
     "new_arrival": ""
   },
   {
-    "code": "GCBE-02",
-    "desc": "GLACIRA BEER MUG 2 PC 480 ML-12 SET CTN",
-    "price": "180.0",
-    "unit": "FOR 2PCS",
-    "category": "BEER MUG",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
-  },
-  {
     "code": "LXZB53",
     "desc": "LANGXU SKULL BEER MUG 490 ML 2 PC COL BOX 18 SET CTN",
     "price": "190.0",
@@ -1450,17 +1329,6 @@ const PRODUCTS = [
     "moq": 4,
     "status": "In Stock",
     "new_arrival": "YES"
-  },
-  {
-    "code": "LXZB02",
-    "desc": "LANGXU BEER MUG 2 PC 447 ML-12 SET CTN",
-    "price": "200.0",
-    "unit": "FOR 2PCS",
-    "category": "BEER MUG",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": ""
   },
   {
     "code": "P124",
@@ -6679,7 +6547,7 @@ const PRODUCTS = [
   {
     "code": "GCBR03",
     "desc": "GLACIRA BOROSILICATE WATER GLASS 320 ML ROUND 6 PC COL BOX 12 SET CTN",
-    "price": "195",
+    "price": "195.0",
     "unit": "FOR 6 PCS",
     "category": "BORO WATER GLASS",
     "department": "Glassware",
@@ -6690,7 +6558,7 @@ const PRODUCTS = [
   {
     "code": "WAGC-4",
     "desc": "GLACIRA WATER GLASS 360 ML 6 PC COLOR BOX 8 SET CTN",
-    "price": "280",
+    "price": "280.0",
     "unit": "FOR 6 PCS",
     "category": "WATER GLASS",
     "department": "Glassware",
@@ -6701,7 +6569,7 @@ const PRODUCTS = [
   {
     "code": "WAGC-5",
     "desc": "GLACIRA WATER GLASS 360 ML 6 PC COLOR BOX 8 SET CTN",
-    "price": "280",
+    "price": "280.0",
     "unit": "FOR 6 PCS",
     "category": "WATER GLASS",
     "department": "Glassware",
@@ -6712,7 +6580,7 @@ const PRODUCTS = [
   {
     "code": "WAGC-6",
     "desc": "GLACIRA WATER GLASS 360 ML 6 PC COLOR BOX 8 SET CTN",
-    "price": "280",
+    "price": "280.0",
     "unit": "FOR 6 PCS",
     "category": "WATER GLASS",
     "department": "Glassware",
@@ -6723,7 +6591,7 @@ const PRODUCTS = [
   {
     "code": "WAGC-7",
     "desc": "GLACIRA WATER GLASS 360 ML 6 PC COLOR BOX 8 SET CTN",
-    "price": "280",
+    "price": "280.0",
     "unit": "FOR 6 PCS",
     "category": "WATER GLASS",
     "department": "Glassware",
@@ -6734,7 +6602,7 @@ const PRODUCTS = [
   {
     "code": "WIGC-4",
     "desc": "GLACIRA WHISKEY GLASS 315 ML 6 PC COL BOX 8 SET CTN",
-    "price": "260",
+    "price": "260.0",
     "unit": "FOR 6 PCS",
     "category": "WHISKEY GLASS",
     "department": "Glassware",
@@ -6745,7 +6613,7 @@ const PRODUCTS = [
   {
     "code": "WIGC-5",
     "desc": "GLACIRA WHISKEY GLASS 315 ML 6 PC COL BOX 8 SET CTN",
-    "price": "260",
+    "price": "260.0",
     "unit": "FOR 6 PCS",
     "category": "WHISKEY GLASS",
     "department": "Glassware",
@@ -6756,7 +6624,7 @@ const PRODUCTS = [
   {
     "code": "WIGC-6",
     "desc": "GLACIRA WHISKEY GLASS 315 ML 6 PC COL BOX 8 SET CTN",
-    "price": "260",
+    "price": "260.0",
     "unit": "FOR 6 PCS",
     "category": "WHISKEY GLASS",
     "department": "Glassware",
@@ -6767,7 +6635,7 @@ const PRODUCTS = [
   {
     "code": "WIGC-7",
     "desc": "GLACIRA WHISKEY GLASS 315 ML 6 PC COL BOX 8 SET CTN",
-    "price": "260",
+    "price": "260.0",
     "unit": "FOR 6 PCS",
     "category": "WHISKEY GLASS",
     "department": "Glassware",
@@ -6778,7 +6646,7 @@ const PRODUCTS = [
   {
     "code": "GC0500",
     "desc": "GLACIRA CORK BOTTLE 1000 ML COLOR BOX PACKING 30 PCS CTN",
-    "price": "100",
+    "price": "100.0",
     "unit": "FOR 1 PCS",
     "category": "GLASS BOTTLES",
     "department": "Glassware",
@@ -6789,7 +6657,7 @@ const PRODUCTS = [
   {
     "code": "Q1031-7",
     "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 10 SET CTN",
-    "price": "850",
+    "price": "850.0",
     "unit": "FOR 7 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6800,7 +6668,7 @@ const PRODUCTS = [
   {
     "code": "Q1031-7H",
     "desc": "EMPIRE 7 PCS KETTLE SET AMBER COLOR WITH GIFT BOX PACKING 10 SET CTN",
-    "price": "1000",
+    "price": "1000.0",
     "unit": "FOR 7 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6811,7 +6679,7 @@ const PRODUCTS = [
   {
     "code": "Q1033-7H",
     "desc": "EMPIRE 7 PCS KETTLE SET AMBER COLOR WITH GIFT BOX PACKING 12 SET CTN",
-    "price": "1000",
+    "price": "1000.0",
     "unit": "FOR 7 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6822,7 +6690,7 @@ const PRODUCTS = [
   {
     "code": "Q1034-5",
     "desc": "EMPIRE 5 PCS KETTLE SET WITH GIFT BOX PACKING 16 SET CTN",
-    "price": "800",
+    "price": "800.0",
     "unit": "FOR 5 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6833,7 +6701,7 @@ const PRODUCTS = [
   {
     "code": "Q1035-5",
     "desc": "EMPIRE 5 PCS KETTLE SET WITH GIFT BOX PACKING 16 SET CTN",
-    "price": "875",
+    "price": "875.0",
     "unit": "FOR 5 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6844,7 +6712,7 @@ const PRODUCTS = [
   {
     "code": "Q1036-7",
     "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 12 SET CTN",
-    "price": "900",
+    "price": "900.0",
     "unit": "FOR 7 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6855,7 +6723,7 @@ const PRODUCTS = [
   {
     "code": "Q1037-5",
     "desc": "EMPIRE 5 PCS KETTLE SET WITH GIFT BOX PACKING 16 SET CTN",
-    "price": "900",
+    "price": "900.0",
     "unit": "FOR 5 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6866,7 +6734,7 @@ const PRODUCTS = [
   {
     "code": "Q1037-7",
     "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 12 SET CTN",
-    "price": "1100",
+    "price": "1100.0",
     "unit": "FOR 7 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6877,7 +6745,7 @@ const PRODUCTS = [
   {
     "code": "Q1037-7H",
     "desc": "EMPIRE 7 PCS KETTLE SET WITH GIFT BOX PACKING 12 SET CTN",
-    "price": "1100",
+    "price": "1100.0",
     "unit": "FOR 7 PCS",
     "category": "KETTLE SET",
     "department": "Glassware",
@@ -6888,7 +6756,7 @@ const PRODUCTS = [
   {
     "code": "Q8632-1H",
     "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 2500 ML WITH HANDLE 16 PCS CTN",
-    "price": "775",
+    "price": "775.0",
     "unit": "FOR 1 PCS",
     "category": "BORO SERVING BOWL",
     "department": "Glassware",
@@ -6899,7 +6767,7 @@ const PRODUCTS = [
   {
     "code": "Q8711-1",
     "desc": "EMPIRE HIGH BOROSILICATE GLASS POT 1800 ML WITH COLOR BOX 24 PCS CTN",
-    "price": "375",
+    "price": "375.0",
     "unit": "FOR 1 PCS",
     "category": "BORO SERVING BOWL",
     "department": "Glassware",
@@ -6910,7 +6778,7 @@ const PRODUCTS = [
   {
     "code": "Q8712-1",
     "desc": "EMPIRE HIGH BOROSILICATE AMBER GLASS POT1800 ML COLOR BOX 24 PCS CTN",
-    "price": "425",
+    "price": "425.0",
     "unit": "FOR 1 PCS",
     "category": "BORO SERVING BOWL",
     "department": "Glassware",
@@ -6921,7 +6789,7 @@ const PRODUCTS = [
   {
     "code": "Q8718-1H",
     "desc": "EMPIRE HIGH BOROSILICATE AMBER GLASS POT 1800 ML COLOR BOX  24 PCS CTN",
-    "price": "425",
+    "price": "425.0",
     "unit": "FOR 1 PCS",
     "category": "BORO SERVING BOWL",
     "department": "Glassware",
@@ -6932,7 +6800,7 @@ const PRODUCTS = [
   {
     "code": "Q8722-1H",
     "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 1800 ML WITH HANDLE 18 PCS CTN",
-    "price": "675",
+    "price": "675.0",
     "unit": "FOR 1 PCS",
     "category": "BORO SERVING BOWL",
     "department": "Glassware",
@@ -6943,7 +6811,7 @@ const PRODUCTS = [
   {
     "code": "Q8723-1",
     "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 2500 ML WITH HANDLE 18 PCS CTN",
-    "price": "675",
+    "price": "675.0",
     "unit": "FOR 1 PCS",
     "category": "BORO SERVING BOWL",
     "department": "Glassware",
@@ -6954,7 +6822,7 @@ const PRODUCTS = [
   {
     "code": "Q8727-1H",
     "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 1800 ML WITH HANDLE 18 PCS CTN",
-    "price": "675",
+    "price": "675.0",
     "unit": "FOR 1 PCS",
     "category": "BORO SERVING BOWL",
     "department": "Glassware",
@@ -6965,7 +6833,7 @@ const PRODUCTS = [
   {
     "code": "Q8837-1H",
     "desc": "EMPIRE HIGH BOROSILICATE SAUCE PAN 3200 ML WITH HANDLE 12 PCS CTN",
-    "price": "875",
+    "price": "875.0",
     "unit": "FOR 1 PCS",
     "category": "BORO SERVING BOWL",
     "department": "Glassware",
@@ -6976,7 +6844,7 @@ const PRODUCTS = [
   {
     "code": "Q16181-1",
     "desc": "EMPIRE HIGH BOROSILICATE KETTLE 1280 ML WITH STRAINER 24 PCS CTN",
-    "price": "500",
+    "price": "500.0",
     "unit": "FOR 1 PCS",
     "category": "GLASS JUG",
     "department": "Glassware",
@@ -6987,7 +6855,7 @@ const PRODUCTS = [
   {
     "code": "Q16188-1",
     "desc": "EMPIRE HIGH BOROSILICATE KETTLE 1280 ML WITH STRAINER 24 PCS CTN",
-    "price": "700",
+    "price": "700.0",
     "unit": "FOR 1 PCS",
     "category": "GLASS JUG",
     "department": "Glassware",
@@ -6998,7 +6866,7 @@ const PRODUCTS = [
   {
     "code": "Q16183-1",
     "desc": "EMPIRE HIGH BOROSILICATE KETTLE 1280 ML WITH STRAINER 24 PCS CTN",
-    "price": "650",
+    "price": "650.0",
     "unit": "FOR 1 PCS",
     "category": "GLASS JUG",
     "department": "Glassware",
@@ -7009,7 +6877,7 @@ const PRODUCTS = [
   {
     "code": "Q16188-1H",
     "desc": "EMPIRE HIGH BOROSILICATE KETTLE 1280 ML WITH STRAINER 24 PCS CTN",
-    "price": "750",
+    "price": "750.0",
     "unit": "FOR 1 PCS",
     "category": "GLASS JUG",
     "department": "Glassware",
