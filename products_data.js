@@ -6829,6 +6829,50 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "STY436A",
+    "desc": "SHINE STAND JUICE GLASS SQUARE 170 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "210",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY436B",
+    "desc": "SHINEMAX JUICE GLASS SQAURE 170 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "210",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY436C",
+    "desc": "SHINEMAX JUICE GLASS SQAURE 170 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "210",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY436D",
+    "desc": "SHINEMAX JUICE GLASS SQAURE 170 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "210",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
