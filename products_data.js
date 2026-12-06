@@ -7731,6 +7731,28 @@ const PRODUCTS = [
     "moq": 2,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMB253C",
+    "desc": "SHINEMAX DESSERT BOWL 150 ML 6 PCS COLOR BOX 12 SET CTN",
+    "price": "210",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMB253B-G",
+    "desc": "SHINEMAX DESSERT BOWL 150 ML 6 PCS COLOR BOX 12 SET CTN",
+    "price": "260",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": "YES"
   }
 ];
 
