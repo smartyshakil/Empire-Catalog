@@ -7515,7 +7515,7 @@ const PRODUCTS = [
   {
     "code": "SPS035-L7",
     "desc": "SHINE MAX 7 PCS LID PUDDING SET 3  LEG COL BOX 6 SET CTN",
-    "price": "500",
+    "price": "500.0",
     "unit": "FOR 7 PCS",
     "category": "PUDDING SET",
     "department": "Glassware",
@@ -7526,7 +7526,7 @@ const PRODUCTS = [
   {
     "code": "SPS034-L7G",
     "desc": "SHINE MAX 7 PCS LID PUDDING SET 3  LEG COL BOX 6 SET CTN",
-    "price": "600",
+    "price": "600.0",
     "unit": "FOR 7 PCS",
     "category": "PUDDING SET",
     "department": "Glassware",
@@ -7537,7 +7537,7 @@ const PRODUCTS = [
   {
     "code": "SMB253C",
     "desc": "SHINEMAX DESSERT BOWL 150 ML 6 PCS COLOR BOX 12 SET",
-    "price": "210",
+    "price": "210.0",
     "unit": "FOR 6 PCS",
     "category": "PUDDING SET",
     "department": "Glassware",
@@ -7548,7 +7548,7 @@ const PRODUCTS = [
   {
     "code": "SMB253B-G",
     "desc": "SHINEMAX DESSERT BOWL 150 ML 6 PCS COLOR BOX 12 SET",
-    "price": "260",
+    "price": "260.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7559,7 +7559,7 @@ const PRODUCTS = [
   {
     "code": "SPS023-L6",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "225",
+    "price": "225.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7570,7 +7570,7 @@ const PRODUCTS = [
   {
     "code": "SPS024-L6",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "225",
+    "price": "225.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7581,7 +7581,7 @@ const PRODUCTS = [
   {
     "code": "SPS025-L6",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "225",
+    "price": "225.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7592,7 +7592,7 @@ const PRODUCTS = [
   {
     "code": "SPS023-L6B",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7603,7 +7603,7 @@ const PRODUCTS = [
   {
     "code": "SPS024-L6B",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7614,7 +7614,7 @@ const PRODUCTS = [
   {
     "code": "SPS025-L6B",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7625,7 +7625,7 @@ const PRODUCTS = [
   {
     "code": "SPS023-L6G",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7636,7 +7636,7 @@ const PRODUCTS = [
   {
     "code": "SPS024-L6G",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7647,7 +7647,7 @@ const PRODUCTS = [
   {
     "code": "SPS025-L6G",
     "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COLOR BOX 12 SET",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7658,7 +7658,7 @@ const PRODUCTS = [
   {
     "code": "SMB412A-B",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7669,7 +7669,7 @@ const PRODUCTS = [
   {
     "code": "SMB412B-B",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7680,7 +7680,7 @@ const PRODUCTS = [
   {
     "code": "SMB412C-B",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7691,7 +7691,7 @@ const PRODUCTS = [
   {
     "code": "SMB412D-B",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7702,7 +7702,7 @@ const PRODUCTS = [
   {
     "code": "SMB412E-B",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7713,7 +7713,7 @@ const PRODUCTS = [
   {
     "code": "SMB412F-B",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7724,7 +7724,7 @@ const PRODUCTS = [
   {
     "code": "SMB412A-G",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7735,7 +7735,7 @@ const PRODUCTS = [
   {
     "code": "SMB412B-G",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7746,7 +7746,7 @@ const PRODUCTS = [
   {
     "code": "SMB412C-G",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7757,7 +7757,7 @@ const PRODUCTS = [
   {
     "code": "SMB412D-G",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7768,7 +7768,7 @@ const PRODUCTS = [
   {
     "code": "SMB412E-G",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7779,7 +7779,7 @@ const PRODUCTS = [
   {
     "code": "SMB412F-G",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COLOR BOX 12 SET",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7790,7 +7790,7 @@ const PRODUCTS = [
   {
     "code": "SMB403-B",
     "desc": "SHINEMAX DESSERT BOWL 100 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "240",
+    "price": "240.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7801,7 +7801,7 @@ const PRODUCTS = [
   {
     "code": "SMB403-G",
     "desc": "SHINEMAX DESSERT BOWL 100 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "240",
+    "price": "240.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7812,11 +7812,55 @@ const PRODUCTS = [
   {
     "code": "SMBB01-2600B",
     "desc": "SHINE MAX DISPENSER PLAIN 2600 ML WITH STAND 16 SET CTN",
-    "price": "575",
+    "price": "575.0",
     "unit": "FOR 1 PCS",
     "category": "DISPENSER",
     "department": "Glassware",
     "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH64-L8B",
+    "desc": "SHINEMAX 7 PCS KETTLE SET WITH REVOLVING STAND 1000ML+130ML COLOR BOX 4 SET CTN",
+    "price": "990.0",
+    "unit": "FOR 1 SET",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 1,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH65-L8B",
+    "desc": "SHINEMAX 7 PCS KETTLE SET WITH REVOLVING STAND 1000ML+130ML COLOR BOX 4 SET IN CTN",
+    "price": "1190.0",
+    "unit": "FOR 1 SET",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 1,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH67-L8B",
+    "desc": "SHINEMAX 7 PCS WATER SET WITH REVOLVING STAND 1550ML+320ML COLOR BOX 4 SET IN CTN",
+    "price": "1375.0",
+    "unit": "FOR 1 SET",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 1,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH67-L8G",
+    "desc": "SHINEMAX 7 PCS WATER SET WITH REVOLVING STAND 1550ML+320ML COLOR BOX 4 SET IN CTN",
+    "price": "1375.0",
+    "unit": "FOR 1 SET",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 1,
     "status": "ADV BOOK",
     "new_arrival": "YES"
   }
