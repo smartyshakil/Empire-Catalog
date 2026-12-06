@@ -7104,6 +7104,83 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": ""
+  },
+  {
+    "code": "SMWH75-L7G",
+    "desc": "SHINEMAX BOROSILICATE 7 PCS LEMON SET 1400ML+320ML",
+    "price": "700",
+    "unit": "FOR 7 PCS",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMWH76-L7G",
+    "desc": "SHINE MAX COLORED 7 PCS LEMON SET COL BOX 6 SET CTN",
+    "price": "675",
+    "unit": "FOR 7 PCS",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY426A",
+    "desc": "SHINEMAX SQUARE JUICE GLASS 205 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY426B",
+    "desc": "SHINEMAX SQUARE JUICE GLASS 205 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY426C",
+    "desc": "SHINEMAX SQUARE JUICE GLASS 205 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY426D",
+    "desc": "SHINEMAX SQUARE JUICE GLASS 205 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMJC102",
+    "desc": "SHINEMAX GLASS BEER MUG 2 PC 500 ML-12 SET CTN",
+    "price": "200",
+    "unit": "FOR 2 PCS",
+    "category": "BEER MUG",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
