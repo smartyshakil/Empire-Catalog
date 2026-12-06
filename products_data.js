@@ -6653,6 +6653,72 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": ""
+  },
+  {
+    "code": "SMB412A",
+    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMB412B",
+    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMB412C",
+    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMB412D",
+    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMB412E",
+    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMB412F",
+    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "185",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
