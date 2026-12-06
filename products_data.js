@@ -7181,6 +7181,105 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SPS033-L1",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "250",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS034-L1",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "250",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS035-L1",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "250",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS033-L1G",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "300",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS034-L1G",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "300",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS035-L1G",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "300",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS033-L1B",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "300",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS034-L1B",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "300",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS035-L1B",
+    "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
+    "price": "300",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
