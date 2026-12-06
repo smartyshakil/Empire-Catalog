@@ -7918,6 +7918,39 @@ const PRODUCTS = [
     "moq": 12,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH67-L8",
+    "desc": "SHINEMAX 7 PCS KETTLE SET WITH REVOLVING STAND",
+    "price": "1275",
+    "unit": "FOR 1 SET",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH66-L8",
+    "desc": "SHINEMAX 7 PCS KETTLE SET WITH REVOLVING STAND",
+    "price": "1100",
+    "unit": "FOR 1 SET",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH64-L8",
+    "desc": "SHINEMAX 7 PCS KETTLE SET WITH REVOLVING STAND",
+    "price": "990",
+    "unit": "FOR 1 SET",
+    "category": "KETTLE SET",
+    "department": "Glassware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": "YES"
   }
 ];
 
