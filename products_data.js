@@ -7863,6 +7863,61 @@ const PRODUCTS = [
     "moq": 1,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "LXZS0609",
+    "desc": "LANGXU WHISKEY GLASS 285 ML COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6PCS",
+    "category": "WHISKEY GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "KRP120",
+    "desc": "KARBON SNACK PLATES 350ML 6 PCS COL BOX 12 SET CTN",
+    "price": "280.0",
+    "unit": "FOR 6PCS",
+    "category": "PLATE SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "KRY1007",
+    "desc": "KARBON WATER GLASS 250 ML  6 PCS COL BOX 12 SET CTN",
+    "price": "210.0",
+    "unit": "FOR 6 PCS",
+    "category": "WATER GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMBC28-L1G",
+    "desc": "SHINE MAX GLASS SIPPER 490 ML - COL BOX - 48 PCS CTN",
+    "price": "120.0",
+    "unit": "FOR 1PCS",
+    "category": "SIPPER",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMBC28-L1B",
+    "desc": "SHINE MAX GLASS SIPPER 490 ML COL BOX 48 PCS CTN",
+    "price": "120.0",
+    "unit": "FOR 1PCS",
+    "category": "SIPPER",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
