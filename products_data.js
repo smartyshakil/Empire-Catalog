@@ -8050,6 +8050,61 @@ const PRODUCTS = [
     "moq": 12,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "STY503A",
+    "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "230",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "In Stock",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY5053B",
+    "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "230",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY503C",
+    "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "230",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY503D",
+    "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "230",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "STY503E",
+    "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "230",
+    "unit": "FOR 6 PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
