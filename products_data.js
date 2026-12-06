@@ -2158,7 +2158,7 @@ const PRODUCTS = [
   {
     "code": "SPS023-L7",
     "desc": "SHINE MAX 3 LEG PUDDING SET COL BOX 6 SET IN CTN",
-    "price": "340.0",
+    "price": "360.0",
     "unit": "FOR 7PCS",
     "category": "PUDDING SET",
     "department": "Glassware",
@@ -2169,7 +2169,7 @@ const PRODUCTS = [
   {
     "code": "SPS024-L7",
     "desc": "SHINE MAX 3 LEG PUDDING SET COL BOX 6 SET IN CTN",
-    "price": "340.0",
+    "price": "360.0",
     "unit": "FOR 7PCS",
     "category": "PUDDING SET",
     "department": "Glassware",
@@ -2180,7 +2180,7 @@ const PRODUCTS = [
   {
     "code": "SPS025-L7",
     "desc": "SHINE MAX 3 LEG PUDDING SET COL BOX 6 SET IN CTN",
-    "price": "340.0",
+    "price": "360.0",
     "unit": "FOR 7PCS",
     "category": "PUDDING SET",
     "department": "Glassware",
@@ -7086,7 +7086,7 @@ const PRODUCTS = [
   {
     "code": "SMIC616-B",
     "desc": "SHINE MAX FISH ICE CUP 140 ML 6 PC COL BOX 12 SET CTN",
-    "price": "260",
+    "price": "260.0",
     "unit": "FOR 6 PCS",
     "category": "ICE CREAM BOWL SET",
     "department": "Glassware",
@@ -7097,7 +7097,7 @@ const PRODUCTS = [
   {
     "code": "SMIC616-G",
     "desc": "SHINE MAX FISH ICE CUP 140 ML 6 PC COL BOX 12 SET CTN",
-    "price": "260",
+    "price": "260.0",
     "unit": "FOR 6 PCS",
     "category": "ICE CREAM BOWL SET",
     "department": "Glassware",
@@ -7108,7 +7108,7 @@ const PRODUCTS = [
   {
     "code": "SMWH75-L7G",
     "desc": "SHINEMAX BOROSILICATE 7 PCS LEMON SET 1400ML+320ML",
-    "price": "700",
+    "price": "700.0",
     "unit": "FOR 7 PCS",
     "category": "LEMON SET",
     "department": "Glassware",
@@ -7119,7 +7119,7 @@ const PRODUCTS = [
   {
     "code": "SMWH76-L7G",
     "desc": "SHINE MAX COLORED 7 PCS LEMON SET COL BOX 6 SET CTN",
-    "price": "675",
+    "price": "675.0",
     "unit": "FOR 7 PCS",
     "category": "LEMON SET",
     "department": "Glassware",
@@ -7130,7 +7130,7 @@ const PRODUCTS = [
   {
     "code": "STY426A",
     "desc": "SHINEMAX SQUARE JUICE GLASS 205 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -7141,7 +7141,7 @@ const PRODUCTS = [
   {
     "code": "STY426B",
     "desc": "SHINEMAX SQUARE JUICE GLASS 205 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -7152,7 +7152,7 @@ const PRODUCTS = [
   {
     "code": "STY426C",
     "desc": "SHINEMAX SQUARE JUICE GLASS 205 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -7163,7 +7163,7 @@ const PRODUCTS = [
   {
     "code": "STY426D",
     "desc": "SHINEMAX SQUARE JUICE GLASS 205 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -7174,7 +7174,7 @@ const PRODUCTS = [
   {
     "code": "SMJC102",
     "desc": "SHINEMAX GLASS BEER MUG 2 PC 500 ML-12 SET CTN",
-    "price": "200",
+    "price": "200.0",
     "unit": "FOR 2 PCS",
     "category": "BEER MUG",
     "department": "Glassware",
@@ -7185,7 +7185,7 @@ const PRODUCTS = [
   {
     "code": "SPS033-L1",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7196,7 +7196,7 @@ const PRODUCTS = [
   {
     "code": "SPS034-L1",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7207,7 +7207,7 @@ const PRODUCTS = [
   {
     "code": "SPS035-L1",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "250",
+    "price": "250.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7218,7 +7218,7 @@ const PRODUCTS = [
   {
     "code": "SPS033-L1G",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7229,7 +7229,7 @@ const PRODUCTS = [
   {
     "code": "SPS034-L1G",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7240,7 +7240,7 @@ const PRODUCTS = [
   {
     "code": "SPS035-L1G",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7251,7 +7251,7 @@ const PRODUCTS = [
   {
     "code": "SPS033-L1B",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7262,7 +7262,7 @@ const PRODUCTS = [
   {
     "code": "SPS034-L1B",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7273,7 +7273,7 @@ const PRODUCTS = [
   {
     "code": "SPS035-L1B",
     "desc": "SHINEMAX GLASS 3 LEG BOWL WITH LID 1000 ML COLOR BOX 12 PCS CTN",
-    "price": "300",
+    "price": "300.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -7284,7 +7284,7 @@ const PRODUCTS = [
   {
     "code": "SMTG373A-L3G",
     "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
-    "price": "320",
+    "price": "320.0",
     "unit": "FOR 3 PCS",
     "category": "CANDY BOWL SET",
     "department": "Glassware",
@@ -7295,7 +7295,7 @@ const PRODUCTS = [
   {
     "code": "SMTG373B-L3G",
     "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
-    "price": "320",
+    "price": "320.0",
     "unit": "FOR 3 PCS",
     "category": "CANDY BOWL SET",
     "department": "Glassware",
@@ -7306,7 +7306,7 @@ const PRODUCTS = [
   {
     "code": "SMTG373C-L3G",
     "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
-    "price": "320",
+    "price": "320.0",
     "unit": "FOR 3 PCS",
     "category": "CANDY BOWL SET",
     "department": "Glassware",
@@ -7317,7 +7317,7 @@ const PRODUCTS = [
   {
     "code": "SMTG373A-L3B",
     "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
-    "price": "320",
+    "price": "320.0",
     "unit": "FOR 3 PCS",
     "category": "CANDY BOWL SET",
     "department": "Glassware",
@@ -7328,7 +7328,7 @@ const PRODUCTS = [
   {
     "code": "SMTG373B-L3B",
     "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
-    "price": "320",
+    "price": "320.0",
     "unit": "FOR 3 PCS",
     "category": "CANDY BOWL SET",
     "department": "Glassware",
@@ -7339,7 +7339,7 @@ const PRODUCTS = [
   {
     "code": "SMTG373C-L7B",
     "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
-    "price": "320",
+    "price": "320.0",
     "unit": "FOR 3 PCS",
     "category": "CANDY BOWL SET",
     "department": "Glassware",
@@ -7350,7 +7350,7 @@ const PRODUCTS = [
   {
     "code": "SMBD002A-L12",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "500",
+    "price": "500.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7361,7 +7361,7 @@ const PRODUCTS = [
   {
     "code": "SMBD002B-L12",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "500",
+    "price": "500.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7372,7 +7372,7 @@ const PRODUCTS = [
   {
     "code": "SMBD002C-L12",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "500",
+    "price": "500.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7383,7 +7383,7 @@ const PRODUCTS = [
   {
     "code": "SMBD002A-L12G",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "660",
+    "price": "660.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7394,7 +7394,7 @@ const PRODUCTS = [
   {
     "code": "SMBD002B-L12G",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "660",
+    "price": "660.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7405,7 +7405,7 @@ const PRODUCTS = [
   {
     "code": "SMBD002C-L12G",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "660",
+    "price": "660.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7416,7 +7416,7 @@ const PRODUCTS = [
   {
     "code": "SMBD002A-L12B",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "660",
+    "price": "660.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7427,7 +7427,7 @@ const PRODUCTS = [
   {
     "code": "SMBD002B-L12B",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "660",
+    "price": "660.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -7438,320 +7438,12 @@ const PRODUCTS = [
   {
     "code": "SMBD002C-L12B",
     "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
-    "price": "660",
+    "price": "660.0",
     "unit": "FOR 12 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
     "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS023-L6",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "225",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS024-L6",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "225",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS025-L6",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "225",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS023-L6G",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "300",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS024-L6G",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "300",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS025-L6G",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "300",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS023-L6B",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "300",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS024-L6B",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "300",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS025-L6B",
-    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "300",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412A-B",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412B-B",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412C-B",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412D-B",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412E-B",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412F-B",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412A-G",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412B-G",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412C-G",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412D-G",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412E-G",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB412F-G",
-    "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "250",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB403-B",
-    "desc": "SHINEMAX DESSERT BOWL 100 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "240",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB403-G",
-    "desc": "SHINEMAX DESSERT BOWL 100 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "240",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMBB01-2600B",
-    "desc": "SHINE MAX DISPENSER PLAIN 2600 ML WITH STAND 16 SET CTN",
-    "price": "575",
-    "unit": "FOR 1 PCS",
-    "category": "DISPENSER",
-    "department": "Glassware",
-    "moq": 2,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS035-L7",
-    "desc": "SHINE MAX 7 PCS LID PUDDING SET 3  LEG COL BOX 6 SET CTN",
-    "price": "500",
-    "unit": "FOR 7 PCS",
-    "category": "PUDDING SET",
-    "department": "Glassware",
-    "moq": 2,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SPS034-L7G",
-    "desc": "SHINE MAX 7 PCS LID PUDDING SET 3  LEG COL BOX 6 SET CTN",
-    "price": "600",
-    "unit": "FOR 7 PCS",
-    "category": "PUDDING SET",
-    "department": "Glassware",
-    "moq": 2,
-    "status": "ADV BOOK",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB253C",
-    "desc": "SHINEMAX DESSERT BOWL 150 ML 6 PCS COLOR BOX 12 SET CTN",
-    "price": "210",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
-    "new_arrival": "YES"
-  },
-  {
-    "code": "SMB253B-G",
-    "desc": "SHINEMAX DESSERT BOWL 150 ML 6 PCS COLOR BOX 12 SET CTN",
-    "price": "260",
-    "unit": "FOR 6 PCS",
-    "category": "BOWL SET",
-    "department": "Glassware",
-    "moq": 4,
-    "status": "In Stock",
     "new_arrival": "YES"
   }
 ];
