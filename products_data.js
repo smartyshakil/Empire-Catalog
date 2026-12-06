@@ -8021,7 +8021,7 @@ const PRODUCTS = [
   {
     "code": "SMTG023-L1",
     "desc": "SHINEMAX 3 LEG CANDY BOWL SET WITH LID 1 PC COL BOX 48 PCS CTN",
-    "price": "65",
+    "price": "65.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -8032,7 +8032,7 @@ const PRODUCTS = [
   {
     "code": "SMTG024-L1",
     "desc": "SHINEMAX 3 LEG CANDY BOWL SET WITH LID 1 PC COL BOX 48 PCS CTN",
-    "price": "65",
+    "price": "65.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -8043,7 +8043,7 @@ const PRODUCTS = [
   {
     "code": "SMTG025-L1",
     "desc": "SHINEMAX 3 LEG CANDY BOWL SET WITH LID 1 PC COL BOX 48 PCS CTN",
-    "price": "65",
+    "price": "65.0",
     "unit": "FOR 1 PCS",
     "category": "CANDY BOWL",
     "department": "Glassware",
@@ -8054,18 +8054,18 @@ const PRODUCTS = [
   {
     "code": "STY503A",
     "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "230",
+    "price": "230.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
     "code": "STY5053B",
     "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "230",
+    "price": "230.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -8076,7 +8076,7 @@ const PRODUCTS = [
   {
     "code": "STY503C",
     "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "230",
+    "price": "230.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -8087,7 +8087,7 @@ const PRODUCTS = [
   {
     "code": "STY503D",
     "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "230",
+    "price": "230.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -8098,7 +8098,7 @@ const PRODUCTS = [
   {
     "code": "STY503E",
     "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "230",
+    "price": "230.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
