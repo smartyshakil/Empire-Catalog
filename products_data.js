@@ -7951,6 +7951,17 @@ const PRODUCTS = [
     "moq": 1,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMP011",
+    "desc": "SHINE MAX SNACK PLATE 6\"-6 PCS COL BOX 12 SET CTN",
+    "price": "290.0",
+    "unit": "FOR 6PCS",
+    "category": "PLATE SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
   }
 ];
 
