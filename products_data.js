@@ -7082,6 +7082,28 @@ const PRODUCTS = [
     "moq": 2,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMIC616-B",
+    "desc": "SHINE MAX FISH ICE CUP 140 ML 6 PC COL BOX 12 SET CTN",
+    "price": "260",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMIC616-G",
+    "desc": "SHINE MAX FISH ICE CUP 140 ML 6 PC COL BOX 12 SET CTN",
+    "price": "260",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
   }
 ];
 
