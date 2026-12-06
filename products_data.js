@@ -7280,6 +7280,72 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG373A-L3G",
+    "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
+    "price": "320",
+    "unit": "FOR 3 PCS",
+    "category": "CANDY BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG373B-L3G",
+    "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
+    "price": "320",
+    "unit": "FOR 3 PCS",
+    "category": "CANDY BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG373C-L3G",
+    "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
+    "price": "320",
+    "unit": "FOR 3 PCS",
+    "category": "CANDY BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG373A-L3B",
+    "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
+    "price": "320",
+    "unit": "FOR 3 PCS",
+    "category": "CANDY BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG373B-L3B",
+    "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
+    "price": "320",
+    "unit": "FOR 3 PCS",
+    "category": "CANDY BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG373C-L7B",
+    "desc": "SHINEMAX CANDY BOWL SET / PICKLE SET GIFT BOX PACK 12 SET CTN",
+    "price": "320",
+    "unit": "FOR 3 PCS",
+    "category": "CANDY BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
