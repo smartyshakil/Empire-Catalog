@@ -7676,6 +7676,39 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMB403-B",
+    "desc": "SHINEMAX DESSERT BOWL 100 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "240",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMB403-G",
+    "desc": "SHINEMAX DESSERT BOWL 100 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "240",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBB01-2600B",
+    "desc": "SHINE MAX DISPENSER PLAIN 2600 ML WITH STAND 16 SET CTN",
+    "price": "575",
+    "unit": "FOR 1 PCS",
+    "category": "DISPENSER",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
