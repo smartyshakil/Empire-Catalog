@@ -8017,6 +8017,39 @@ const PRODUCTS = [
     "moq": 12,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG023-L1",
+    "desc": "SHINEMAX 3 LEG CANDY BOWL SET WITH LID 1 PC COL BOX 48 PCS CTN",
+    "price": "65",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG024-L1",
+    "desc": "SHINEMAX 3 LEG CANDY BOWL SET WITH LID 1 PC COL BOX 48 PCS CTN",
+    "price": "65",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMTG025-L1",
+    "desc": "SHINEMAX 3 LEG CANDY BOWL SET WITH LID 1 PC COL BOX 48 PCS CTN",
+    "price": "65",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
