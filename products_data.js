@@ -7346,6 +7346,105 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002A-L12",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "500",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002B-L12",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "500",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002C-L12",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "500",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002A-L12G",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "660",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002B-L12G",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "660",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002C-L12G",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "660",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002A-L12B",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "660",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002B-L12B",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "660",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBD002C-L12B",
+    "desc": "SHINEMAX BOWL PLATE SET 150 ML 6+6 GIFT BOX 6 SET CTN",
+    "price": "660",
+    "unit": "FOR 12 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
