@@ -8109,7 +8109,7 @@ const PRODUCTS = [
   {
     "code": "STY431A",
     "desc": "SHINEMAX SQUARE LONG JUICE GLASS 230 ML 6 PC COL BOX 12 SET CTN",
-    "price": "240",
+    "price": "240.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -8120,7 +8120,7 @@ const PRODUCTS = [
   {
     "code": "STY431B",
     "desc": "SHINEMAX SQUARE LONG JUICE GLASS 230 ML 6 PC COL BOX 12 SET CTN",
-    "price": "240",
+    "price": "240.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -8131,7 +8131,7 @@ const PRODUCTS = [
   {
     "code": "STY431C",
     "desc": "SHINEMAX SQUARE LONG JUICE GLASS 230 ML 6 PC COL BOX 12 SET CTN",
-    "price": "240",
+    "price": "240.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -8142,7 +8142,7 @@ const PRODUCTS = [
   {
     "code": "STY431D",
     "desc": "SHINEMAX SQUARE LONG JUICE GLASS 230 ML 6 PC COL BOX 12 SET CTN",
-    "price": "240",
+    "price": "240.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -8153,7 +8153,7 @@ const PRODUCTS = [
   {
     "code": "STY431E",
     "desc": "SHINEMAX SQUARE LONG JUICE GLASS 230 ML 6 PC COL BOX 12 SET CTN",
-    "price": "240",
+    "price": "240.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -8164,67 +8164,67 @@ const PRODUCTS = [
   {
     "code": "SMJ1013",
     "desc": "SHINEMAX JUICE GLASS 240 ML 6 PC COL BOX 12 SET CTN",
-    "price": "170",
+    "price": "170.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
     "code": "SMJ1020",
     "desc": "SHINEMAX JUICE GLASS 240 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "170",
+    "price": "170.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
     "code": "SMJ1031",
     "desc": "SHINEMAX JUICE GLASS 240 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "170",
+    "price": "170.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
     "code": "SMJ1032",
     "desc": "SHINEMAX JUICE GLASS 240 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "170",
+    "price": "170.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
     "code": "SMJ1036",
     "desc": "SHINEMAX JUICE GLASS 240 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "170",
+    "price": "170.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
     "code": "SMJ1037",
     "desc": "SHINEMAX JUICE GLASS 240 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "170",
+    "price": "170.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   }
 ];
