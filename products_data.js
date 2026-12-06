@@ -7445,6 +7445,72 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMB407",
+    "desc": "SHINE MAX BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "220.0",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMB407-B",
+    "desc": "SHINE MAX BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "285.0",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMB407-G",
+    "desc": "SHINE MAX BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "285.0",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMBB02-3600G",
+    "desc": "SHINE MAX DISPENSER PLAIN 3600 ML WITH STAND 12 SET CTN",
+    "price": "700.0",
+    "unit": "FOR 1 PCS",
+    "category": "DISPENSER",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMBB12-4200-B",
+    "desc": "SHINE MAX SQUARE DISPENSER PLAIN 4200 ML WITH STAND 12 SET CTN",
+    "price": "775.0",
+    "unit": "FOR 1 PCS",
+    "category": "DISPENSER",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBB12-4200-G",
+    "desc": "SHINE MAX SQUARE DISPENSER PLAIN 4200 ML WITH STAND 12 SET CTN",
+    "price": "775.0",
+    "unit": "FOR 1 PCS",
+    "category": "DISPENSER",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
