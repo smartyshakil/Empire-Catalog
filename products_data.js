@@ -6657,7 +6657,7 @@ const PRODUCTS = [
   {
     "code": "SMB412A",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6668,7 +6668,7 @@ const PRODUCTS = [
   {
     "code": "SMB412B",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6679,7 +6679,7 @@ const PRODUCTS = [
   {
     "code": "SMB412C",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6690,7 +6690,7 @@ const PRODUCTS = [
   {
     "code": "SMB412D",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6701,7 +6701,7 @@ const PRODUCTS = [
   {
     "code": "SMB412E",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6712,7 +6712,7 @@ const PRODUCTS = [
   {
     "code": "SMB412F",
     "desc": "SHINEMAX DESSERT BOWL 120 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "185",
+    "price": "185.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6723,7 +6723,7 @@ const PRODUCTS = [
   {
     "code": "SMB403",
     "desc": "SHINEMAX DESSERT BOWL 100 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180",
+    "price": "180.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6734,7 +6734,7 @@ const PRODUCTS = [
   {
     "code": "SMB451A",
     "desc": "SHINEMAX DESSERT BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180",
+    "price": "180.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6745,7 +6745,7 @@ const PRODUCTS = [
   {
     "code": "SMB451B",
     "desc": "SHINEMAX DESSERT BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180",
+    "price": "180.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6756,7 +6756,7 @@ const PRODUCTS = [
   {
     "code": "SMB451C",
     "desc": "SHINEMAX DESSERT BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180",
+    "price": "180.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6767,7 +6767,7 @@ const PRODUCTS = [
   {
     "code": "SMB451D",
     "desc": "SHINEMAX DESSERT BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180",
+    "price": "180.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6778,7 +6778,7 @@ const PRODUCTS = [
   {
     "code": "SMB409A",
     "desc": "SHINEMAX DESSERT BOWL 110 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "200",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6789,7 +6789,7 @@ const PRODUCTS = [
   {
     "code": "SMB409B",
     "desc": "SHINEMAX DESSERT BOWL 110 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "200",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6800,7 +6800,7 @@ const PRODUCTS = [
   {
     "code": "SMB409C",
     "desc": "SHINEMAX DESSERT BOWL 110 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "200",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6811,7 +6811,7 @@ const PRODUCTS = [
   {
     "code": "SMB409D",
     "desc": "SHINEMAX DESSERT BOWL 110 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "200",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6822,7 +6822,7 @@ const PRODUCTS = [
   {
     "code": "SMB409E",
     "desc": "SHINEMAX DESSERT BOWL 110 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "200",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6833,7 +6833,7 @@ const PRODUCTS = [
   {
     "code": "STY436A",
     "desc": "SHINE STAND JUICE GLASS SQUARE 170 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "210",
+    "price": "210.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -6844,7 +6844,7 @@ const PRODUCTS = [
   {
     "code": "STY436B",
     "desc": "SHINEMAX JUICE GLASS SQAURE 170 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "210",
+    "price": "210.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -6855,7 +6855,7 @@ const PRODUCTS = [
   {
     "code": "STY436C",
     "desc": "SHINEMAX JUICE GLASS SQAURE 170 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "210",
+    "price": "210.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
     "department": "Glassware",
@@ -6866,9 +6866,119 @@ const PRODUCTS = [
   {
     "code": "STY436D",
     "desc": "SHINEMAX JUICE GLASS SQAURE 170 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "210",
+    "price": "210.0",
     "unit": "FOR 6 PCS",
     "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMIC616",
+    "desc": "SHINE MAX FISH ICE CUP 140 ML 6 PC COL BOX 12 SET CTN",
+    "price": "210.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMIC656D-B",
+    "desc": "SHINE MAX FISH ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMIC656F-B",
+    "desc": "SHINE MAX FISH ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMIC656D-G",
+    "desc": "SHINE MAX FISH ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMIC656F-G",
+    "desc": "SHINE MAX FISH ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMIC656B-B",
+    "desc": "SHINE MAX NEW ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMIC656B-G",
+    "desc": "SHINE MAX NEW ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMIC656C-B",
+    "desc": "SHINE MAX NEW ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMIC656E-B",
+    "desc": "SHINE MAX NEW ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMIC656E-G",
+    "desc": "SHINE MAX NEW ICE CUP 180 ML 6 PC COL BOX 12 SET CTN",
+    "price": "330.0",
+    "unit": "FOR 6 PCS",
+    "category": "ICE CREAM BOWL",
     "department": "Glassware",
     "moq": 4,
     "status": "ADV BOOK",
