@@ -7709,6 +7709,28 @@ const PRODUCTS = [
     "moq": 2,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SPS035-L7",
+    "desc": "SHINE MAX 7 PCS LID PUDDING SET 3  LEG COL BOX 6 SET CTN",
+    "price": "500",
+    "unit": "FOR 7 PCS",
+    "category": "PUDDING SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS034-L7G",
+    "desc": "SHINE MAX 7 PCS LID PUDDING SET 3  LEG COL BOX 6 SET CTN",
+    "price": "600",
+    "unit": "FOR 7 PCS",
+    "category": "PUDDING SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
