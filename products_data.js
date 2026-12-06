@@ -7445,6 +7445,105 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SPS023-L6",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "225",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS024-L6",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "225",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS025-L6",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "225",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS023-L6G",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "300",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS024-L6G",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "300",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS025-L6G",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "300",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS023-L6B",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "300",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS024-L6B",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "300",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SPS025-L6B",
+    "desc": "SHINEMAX 3 LEG DESSERT BOWL 220 ML 6 PCS COL BOX 12 SET CTN",
+    "price": "300",
+    "unit": "FOR 6 PCS",
+    "category": "BOWL SET",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
