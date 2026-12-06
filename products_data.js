@@ -6983,6 +6983,105 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": "YES"
+  },
+  {
+    "code": "LXY5004",
+    "desc": "LANGXU JUICE GLASS 248 ML BROWN BOX-12 SET CTN",
+    "price": "200.0",
+    "unit": "FOR 6PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "LXY1101",
+    "desc": "LANGXU PLAIN ROUND JUICE GLASS 230 ML COLOR BOX 12 SET CTN",
+    "price": "200.0",
+    "unit": "FOR 6PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMWH76-L7B",
+    "desc": "SHINE MAX COLORED 7 PCS LEMON SET COL BOX 6 SET CTN",
+    "price": "675.0",
+    "unit": "FOR 7PCS",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "STY721",
+    "desc": "SHINE MAX FISH GLASS 195 ML 6 PC COL BOX 12 SET CTN",
+    "price": "235.0",
+    "unit": "FOR 6PCS",
+    "category": "JUICE GLASS",
+    "department": "Glassware",
+    "moq": 4,
+    "status": "ADV BOOK",
+    "new_arrival": ""
+  },
+  {
+    "code": "SMWH76-L7",
+    "desc": "SHINE MAX  7 PCS LEMON SET 1550ML+320ML COL BOX 6 SET CTN",
+    "price": "550.0",
+    "unit": "FOR 1 SET",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH75-L7",
+    "desc": "SHINEMAX LEMON SET 1500ML+320ML COLOR BOX PACK 6 SET CTN",
+    "price": "600.0",
+    "unit": "FOR 1 SET",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBB12-4200-BE",
+    "desc": "SHINE MAX SQUARE DISPENSER PRINTED 4200 ML WITH STAND 12 SET CTN",
+    "price": "850.0",
+    "unit": "FOR 1 PCS",
+    "category": "DISPENSER",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBB12-4200-GE",
+    "desc": "SHINE MAX SQUARE DISPENSER PRINTED 4200 ML WITH STAND 12 SET CTN",
+    "price": "850.0",
+    "unit": "FOR 1 PCS",
+    "category": "DISPENSER",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMWH75-L7B",
+    "desc": "SHINEMAX BOROSILICATE 7 PCS LEMON SET 1400ML+320ML GIFT BOX 6 SET CTN",
+    "price": "700.0",
+    "unit": "FOR 7PCS",
+    "category": "LEMON SET",
+    "department": "Glassware",
+    "moq": 2,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
