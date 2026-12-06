@@ -7962,6 +7962,17 @@ const PRODUCTS = [
     "moq": 4,
     "status": "ADV BOOK",
     "new_arrival": ""
+  },
+  {
+    "code": "LXBQ02",
+    "desc": "LANGXU ICE CREAM DESSERT BOWL 190 ML 2 PCS COL BOX 24 SET CTN",
+    "price": "170",
+    "unit": "FOR 2 PCS",
+    "category": "ICE CREAM BOWL SET",
+    "department": "Glassware",
+    "moq": 6,
+    "status": "In Stock",
+    "new_arrival": "YES"
   }
 ];
 
