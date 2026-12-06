@@ -7973,6 +7973,50 @@ const PRODUCTS = [
     "moq": 6,
     "status": "In Stock",
     "new_arrival": "YES"
+  },
+  {
+    "code": "SMBC45",
+    "desc": "SHINEMAX BOROSILICATE DOUBLE WALL MUG 250 ML 1 PC COL BOX 100 PCS CTN",
+    "price": "100",
+    "unit": "FOR 1 PCS",
+    "category": "TEA MUG",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBC46",
+    "desc": "SHINEMAX BOROSILICATE DOUBLE WALL MUG 350 ML 1 PC COL BOX 60 PCS CTN",
+    "price": "110",
+    "unit": "FOR 1 PCS",
+    "category": "TEA MUG",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBC42A",
+    "desc": "SHINEMAX BOROSILICATE DOUBLE WALL MUG 250 ML 1 PC COL BOX 100 PCS CTN",
+    "price": "120",
+    "unit": "FOR 1 PCS",
+    "category": "TEA MUG",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "SMBC43A",
+    "desc": "SHINEMAX BOROSILICATE DOUBLE WALL MUG 350 ML 1 PC COL BOX 60 PCS CTN",
+    "price": "130",
+    "unit": "FOR 1 PCS",
+    "category": "TEA MUG",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "ADV BOOK",
+    "new_arrival": "YES"
   }
 ];
 
