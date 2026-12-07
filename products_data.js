@@ -8114,7 +8114,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": ""
   },
   {
@@ -8125,7 +8125,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": ""
   },
   {
@@ -8136,7 +8136,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
@@ -8147,7 +8147,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
@@ -8158,7 +8158,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "In Stock",
+    "status": "ADV BOOK",
     "new_arrival": "YES"
   },
   {
