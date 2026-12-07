@@ -7539,7 +7539,7 @@ const PRODUCTS = [
     "desc": "SHINEMAX DESSERT BOWL 150 ML 6 PCS COLOR BOX 12 SET",
     "price": "210.0",
     "unit": "FOR 6 PCS",
-    "category": "PUDDING SET",
+    "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
     "status": "ADV BOOK",
