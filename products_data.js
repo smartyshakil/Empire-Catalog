@@ -7289,7 +7289,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7300,7 +7300,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7311,7 +7311,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7322,7 +7322,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7333,7 +7333,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7344,7 +7344,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
