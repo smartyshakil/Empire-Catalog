@@ -7190,7 +7190,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7201,7 +7201,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7212,7 +7212,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7223,7 +7223,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7234,7 +7234,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7245,7 +7245,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7256,7 +7256,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7267,7 +7267,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7278,7 +7278,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7355,7 +7355,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 2,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7366,7 +7366,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7377,7 +7377,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7388,7 +7388,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7399,7 +7399,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7410,7 +7410,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7421,7 +7421,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7432,7 +7432,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7443,7 +7443,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7454,7 +7454,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7465,7 +7465,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7476,7 +7476,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7487,7 +7487,7 @@ const PRODUCTS = [
     "category": "DISPENSER",
     "department": "Glassware",
     "moq": 2,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7498,7 +7498,7 @@ const PRODUCTS = [
     "category": "DISPENSER",
     "department": "Glassware",
     "moq": 2,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7509,7 +7509,7 @@ const PRODUCTS = [
     "category": "DISPENSER",
     "department": "Glassware",
     "moq": 2,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7531,7 +7531,7 @@ const PRODUCTS = [
     "category": "PUDDING SET",
     "department": "Glassware",
     "moq": 2,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7542,7 +7542,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7553,7 +7553,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7564,7 +7564,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7575,7 +7575,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7586,7 +7586,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7597,7 +7597,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7608,7 +7608,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7619,7 +7619,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7630,7 +7630,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7641,7 +7641,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7652,7 +7652,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7663,7 +7663,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7674,7 +7674,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7685,7 +7685,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7696,7 +7696,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7707,7 +7707,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7718,7 +7718,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7729,7 +7729,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7740,7 +7740,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7751,7 +7751,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7762,7 +7762,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7773,7 +7773,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7784,7 +7784,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7795,7 +7795,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7806,7 +7806,7 @@ const PRODUCTS = [
     "category": "BOWL SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7817,7 +7817,7 @@ const PRODUCTS = [
     "category": "DISPENSER",
     "department": "Glassware",
     "moq": 2,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
