@@ -6734,7 +6734,7 @@ const PRODUCTS = [
   {
     "code": "SMB451A",
     "desc": "SHINEMAX DESSERT BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180.0",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6745,7 +6745,7 @@ const PRODUCTS = [
   {
     "code": "SMB451B",
     "desc": "SHINEMAX DESSERT BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180.0",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6756,7 +6756,7 @@ const PRODUCTS = [
   {
     "code": "SMB451C",
     "desc": "SHINEMAX DESSERT BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180.0",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
@@ -6767,7 +6767,7 @@ const PRODUCTS = [
   {
     "code": "SMB451D",
     "desc": "SHINEMAX DESSERT BOWL 160 ML 6 PCS COL BOX 12 SET CTN",
-    "price": "180.0",
+    "price": "200.0",
     "unit": "FOR 6 PCS",
     "category": "BOWL SET",
     "department": "Glassware",
