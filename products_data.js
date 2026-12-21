@@ -7828,7 +7828,7 @@ const PRODUCTS = [
     "category": "KETTLE SET",
     "department": "Glassware",
     "moq": 1,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7839,7 +7839,7 @@ const PRODUCTS = [
     "category": "KETTLE SET",
     "department": "Glassware",
     "moq": 1,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7850,7 +7850,7 @@ const PRODUCTS = [
     "category": "LEMON SET",
     "department": "Glassware",
     "moq": 1,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7861,7 +7861,7 @@ const PRODUCTS = [
     "category": "LEMON SET",
     "department": "Glassware",
     "moq": 1,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7872,7 +7872,7 @@ const PRODUCTS = [
     "category": "WHISKEY GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7883,7 +7883,7 @@ const PRODUCTS = [
     "category": "PLATE SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7894,7 +7894,7 @@ const PRODUCTS = [
     "category": "WATER GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7905,7 +7905,7 @@ const PRODUCTS = [
     "category": "SIPPER",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7916,7 +7916,7 @@ const PRODUCTS = [
     "category": "SIPPER",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7927,7 +7927,7 @@ const PRODUCTS = [
     "category": "LEMON SET",
     "department": "Glassware",
     "moq": 1,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7938,7 +7938,7 @@ const PRODUCTS = [
     "category": "LEMON SET",
     "department": "Glassware",
     "moq": 1,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7949,7 +7949,7 @@ const PRODUCTS = [
     "category": "KETTLE SET",
     "department": "Glassware",
     "moq": 1,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7960,7 +7960,7 @@ const PRODUCTS = [
     "category": "PLATE SET",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -7982,7 +7982,7 @@ const PRODUCTS = [
     "category": "TEA MUG",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -7993,7 +7993,7 @@ const PRODUCTS = [
     "category": "TEA MUG",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8004,7 +8004,7 @@ const PRODUCTS = [
     "category": "TEA MUG",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8015,7 +8015,7 @@ const PRODUCTS = [
     "category": "TEA MUG",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8026,7 +8026,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8037,7 +8037,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8048,7 +8048,7 @@ const PRODUCTS = [
     "category": "CANDY BOWL",
     "department": "Glassware",
     "moq": 12,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8059,7 +8059,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8070,7 +8070,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8081,7 +8081,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8092,7 +8092,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8103,7 +8103,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8114,7 +8114,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -8125,7 +8125,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": ""
   },
   {
@@ -8136,7 +8136,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8147,7 +8147,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8158,7 +8158,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8169,7 +8169,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8180,7 +8180,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8191,7 +8191,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8202,7 +8202,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8213,7 +8213,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   },
   {
@@ -8224,7 +8224,7 @@ const PRODUCTS = [
     "category": "JUICE GLASS",
     "department": "Glassware",
     "moq": 4,
-    "status": "ADV BOOK",
+    "status": "In Stock",
     "new_arrival": "YES"
   }
 ];
