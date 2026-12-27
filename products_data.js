@@ -8240,7 +8240,7 @@ const PRODUCTS = [
   },
   {
     "code": "DEPKI-PLAIN",
-    "desc": "STEEL BOTTLE 350 ML MIX  COL BOX 120 PCS CTN",
+    "desc": "STEEL BOTTLE 350 ML MIX COL BOX 120 PCS CTN",
     "price": "138",
     "unit": "FOR 1 PCS",
     "category": "BOTTLES",
