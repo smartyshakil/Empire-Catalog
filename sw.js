@@ -1,5 +1,5 @@
-const CACHE_NAME = 'empire-catalog-v3.27';
-const IMAGE_CACHE_NAME = 'empire-images-v3.27';
+const CACHE_NAME = 'empire-catalog-v3.28';
+const IMAGE_CACHE_NAME = 'empire-images-v3.28';
 
 const ASSETS_TO_CACHE = [
   './',
