@@ -8270,6 +8270,116 @@ const PRODUCTS = [
     "moq": 12,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "TB-33PCS-RND",
+    "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING TURQUOISE BORNA",
+    "price": "1650",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "YB-33PCS-RND",
+    "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING YELLOW BORNA",
+    "price": "1650",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "AB-33PCS-RND",
+    "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING ARAYLI BLACK",
+    "price": "1650",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "BR-33PCS-RND",
+    "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING BROWN 1028",
+    "price": "1650",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "TP-33PCS-RND",
+    "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING TURQUOISE PALIZ",
+    "price": "1650",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "TA-33PCS-SQR",
+    "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING TURQUOISE ALIS",
+    "price": "1750",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "GA-33PCS-SQR",
+    "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING GREY ANIL",
+    "price": "1750",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "BD-33PCS-SQR",
+    "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING BROWN DALIRA",
+    "price": "1750",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "GB-33PCS-SQR",
+    "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING GREEN BATIS",
+    "price": "1750",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "BB-33PCS-SQR",
+    "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING BLUE BATIS",
+    "price": "1750",
+    "unit": "FOR 1 PCS",
+    "category": "DINNER SET",
+    "department": "Kitchenware",
+    "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
