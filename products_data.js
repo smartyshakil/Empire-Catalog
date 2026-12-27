@@ -8424,6 +8424,50 @@ const PRODUCTS = [
     "moq": 100,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "MUG-2",
+    "desc": "EMPIRE ACRYLIC SIPPER BOX PACK 60 PCS CTN",
+    "price": "110",
+    "unit": "FOR 1 PCS",
+    "category": "ACRYLIC SIPPER",
+    "department": "Kitchenware",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "MUG-3",
+    "desc": "EMPIRE ACRYLIC SIPPER BOX PACK 60 PCS CTN",
+    "price": "110",
+    "unit": "FOR 1 PCS",
+    "category": "ACRYLIC SIPPER",
+    "department": "Kitchenware",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "MUG-4",
+    "desc": "EMPIRE ACRYLIC SIPPER BOX PACK 60 PCS CTN",
+    "price": "110",
+    "unit": "FOR 1 PCS",
+    "category": "ACRYLIC SIPPER",
+    "department": "Kitchenware",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "MUG-5",
+    "desc": "EMPIRE ACRYLIC SIPPER BOX PACK 60 PCS CTN",
+    "price": "110",
+    "unit": "FOR 1 PCS",
+    "category": "ACRYLIC SIPPER",
+    "department": "Kitchenware",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
