@@ -8424,6 +8424,17 @@ const PRODUCTS = [
     "moq": 4,
     "status": "In Stock",
     "new_arrival": "YES"
+  },
+  {
+    "code": "TB032",
+    "desc": "LIMARTUR CANDY BOWL SET WITH LID 1 PC COL BOX 36 PCS CTN",
+    "price": "90",
+    "unit": "FOR 1 PCS",
+    "category": "CANDY BOWL",
+    "department": "Glassware",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
