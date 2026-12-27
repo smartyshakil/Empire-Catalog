@@ -8226,6 +8226,28 @@ const PRODUCTS = [
     "moq": 4,
     "status": "In Stock",
     "new_arrival": "YES"
+  },
+  {
+    "code": "DEPKI-PRINTED",
+    "desc": "STEEL BOTTLE 350 ML MIX PRINT COL BOX 120 PCS CTN",
+    "price": "148.0",
+    "unit": "FOR 1PCS",
+    "category": "BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 24,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "DEPKI-PLAIN",
+    "desc": "STEEL BOTTLE 350 ML MIX  COL BOX 120 PCS CTN",
+    "price": "138",
+    "unit": "FOR 1 PCS",
+    "category": "BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 24,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
