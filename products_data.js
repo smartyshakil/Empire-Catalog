@@ -8063,7 +8063,7 @@ const PRODUCTS = [
     "new_arrival": "YES"
   },
   {
-    "code": "STY5053B",
+    "code": "STY503B",
     "desc": "SHINEMAX STAND JUICE GLASS 180 ML 6 PCS COL BOX 12 SET CTN",
     "price": "230.0",
     "unit": "FOR 6 PCS",
