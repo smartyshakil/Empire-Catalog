@@ -8241,7 +8241,7 @@ const PRODUCTS = [
   {
     "code": "DEPKI-PLAIN",
     "desc": "STEEL BOTTLE 350 ML MIX COL BOX 120 PCS CTN",
-    "price": "138",
+    "price": "138.0",
     "unit": "FOR 1 PCS",
     "category": "BOTTLES",
     "department": "vaccum_bottles",
@@ -8252,7 +8252,7 @@ const PRODUCTS = [
   {
     "code": "C-500",
     "desc": "EMPIRE COLA BOTTLE 500 ML WHITE BOX 50 PCS CTN",
-    "price": "175",
+    "price": "175.0",
     "unit": "FOR 1 PCS",
     "category": "BOTTLES",
     "department": "vaccum_bottles",
@@ -8263,7 +8263,7 @@ const PRODUCTS = [
   {
     "code": "HK-4200",
     "desc": "TRAVEL POT FLASK 4 LTR WITH COLOR BOX 12 PCS CTN",
-    "price": "1600",
+    "price": "1600.0",
     "unit": "FOR 1 PCS",
     "category": "BOTTLES",
     "department": "vaccum_bottles",
@@ -8274,7 +8274,7 @@ const PRODUCTS = [
   {
     "code": "TB-33PCS-RND",
     "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING TURQUOISE BORNA",
-    "price": "1650",
+    "price": "1650.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8285,7 +8285,7 @@ const PRODUCTS = [
   {
     "code": "YB-33PCS-RND",
     "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING YELLOW BORNA",
-    "price": "1650",
+    "price": "1650.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8296,7 +8296,7 @@ const PRODUCTS = [
   {
     "code": "AB-33PCS-RND",
     "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING ARAYLI BLACK",
-    "price": "1650",
+    "price": "1650.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8307,7 +8307,7 @@ const PRODUCTS = [
   {
     "code": "BR-33PCS-RND",
     "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING BROWN 1028",
-    "price": "1650",
+    "price": "1650.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8318,7 +8318,7 @@ const PRODUCTS = [
   {
     "code": "TP-33PCS-RND",
     "desc": "OPAL 33 PCS ROUND DINNER SET POLYFOAM PACKING TURQUOISE PALIZ",
-    "price": "1650",
+    "price": "1650.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8329,7 +8329,7 @@ const PRODUCTS = [
   {
     "code": "TA-33PCS-SQR",
     "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING TURQUOISE ALIS",
-    "price": "1750",
+    "price": "1750.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8340,7 +8340,7 @@ const PRODUCTS = [
   {
     "code": "GA-33PCS-SQR",
     "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING GREY ANIL",
-    "price": "1750",
+    "price": "1750.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8351,7 +8351,7 @@ const PRODUCTS = [
   {
     "code": "BD-33PCS-SQR",
     "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING BROWN DALIRA",
-    "price": "1750",
+    "price": "1750.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8362,7 +8362,7 @@ const PRODUCTS = [
   {
     "code": "GB-33PCS-SQR",
     "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING GREEN BATIS",
-    "price": "1750",
+    "price": "1750.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
@@ -8373,11 +8373,55 @@ const PRODUCTS = [
   {
     "code": "BB-33PCS-SQR",
     "desc": "OPAL 33 PCS SQUARE DINNER SET POLYFOAM PACKING BLUE BATIS",
-    "price": "1750",
+    "price": "1750.0",
     "unit": "FOR 1 PCS",
     "category": "DINNER SET",
     "department": "Kitchenware",
     "moq": 1,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "283-900ML",
+    "desc": "PLASTIC SPACE CHARCTER BOTTLE BULK PACKING 100 PCS CTN'",
+    "price": "60.0",
+    "unit": "FOR 1PCS",
+    "category": "VACCUM BOTTLE",
+    "department": "Glassware",
+    "moq": 100,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "284-900ML",
+    "desc": "PLASTIC FIFA CHARCTER BOTTLE BULK PACKING 100 PCS CTN",
+    "price": "60.0",
+    "unit": "FOR 1PCS",
+    "category": "VACCUM BOTTLE",
+    "department": "Glassware",
+    "moq": 100,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "281-900ML",
+    "desc": "PLASTIC NINJA CHARCTER BOTTLE BULK PACKING 100 PCS CTN",
+    "price": "60.0",
+    "unit": "FOR 1PCS",
+    "category": "VACCUM BOTTLE",
+    "department": "Glassware",
+    "moq": 100,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "282-900ML",
+    "desc": "PLASTIC SPACE RAINBOW CHARCTER BOTTLE BULK PACKING 100 PCS CTN",
+    "price": "60.0",
+    "unit": "FOR 1PCS",
+    "category": "VACCUM BOTTLE",
+    "department": "Glassware",
+    "moq": 100,
     "status": "In Stock",
     "new_arrival": ""
   }
