@@ -8248,6 +8248,28 @@ const PRODUCTS = [
     "moq": 24,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "C-500",
+    "desc": "EMPIRE COLA BOTTLE 500 ML WHITE BOX 50 PCS CTN",
+    "price": "175",
+    "unit": "FOR 1 PCS",
+    "category": "BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
+  },
+  {
+    "code": "HK-4200",
+    "desc": "TRAVEL POT FLASK 4 LTR WITH COLOR BOX 12 PCS CTN",
+    "price": "1600",
+    "unit": "FOR 1 PCS",
+    "category": "BOTTLES",
+    "department": "vaccum_bottles",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": ""
   }
 ];
 
