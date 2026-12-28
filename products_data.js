@@ -8193,6 +8193,28 @@ const PRODUCTS = [
     "moq": 12,
     "status": "In Stock",
     "new_arrival": ""
+  },
+  {
+    "code": "EMP-TP48-12",
+    "desc": "EMPIRE SALT/PEPPER JAR  12 PCS INNER 144 PC CTN",
+    "price": "34.0",
+    "unit": "FOR 1 PCS",
+    "category": "SALT PEPPER",
+    "department": "Kitchenware",
+    "moq": 36,
+    "status": "In Stock",
+    "new_arrival": "YES"
+  },
+  {
+    "code": "EMP-TP48-SET",
+    "desc": "SALT PEPPER STAND COLOR BOX PACKING 72 SET CTN",
+    "price": "112.0",
+    "unit": "FOR 1 SET",
+    "category": "SALT PEPPER",
+    "department": "Kitchenware",
+    "moq": 12,
+    "status": "In Stock",
+    "new_arrival": "YES"
   }
 ];
 
